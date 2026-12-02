@@ -1,3 +1,10 @@
-theme: jekyll-theme-cayman
 title: Edkallenn Silva de Lima
-description: Agente de Polícia Federal e Professor
+description: Agente de Polícia Federal, Chefe de NTI, Professor Universitário, Mestre em Ciência da Computação e Autor de livros em Tecnologia e Ciência de Dados.
+lang: pt-BR
+url: https://edkallenn.github.io
+author: Edkallenn Silva de Lima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md

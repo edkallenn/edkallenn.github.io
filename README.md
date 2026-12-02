@@ -1,8 +1,9 @@
-# [Quem sou eu?](https://edkallenn.github.io/)
-* Eu sou, basicamente, policial federal e professor, mestre em Ciência da Computação e apaixonado pelo conhecimento. Pai e marido devotado.
+## Quem sou eu?
+
+* Eu sou policial federal e professor, mestre em Ciência da Computação e apaixonado pelo conhecimento. Pai e marido devotado.
 
 <div align="center">
-  <img src="https://live.staticflickr.com/1905/44893317802_ed542612f9.jpg" height="400">
+  <img src="https://live.staticflickr.com/1905/44893317802_ed542612f9.jpg" alt="Foto de perfil de Edkallenn Silva de Lima" width="478" height="478">
 </div>
 
 ## Sumário
@@ -19,352 +20,324 @@
 - [Cursos, estágios e Seminários](#cursos-estágios-e-seminários)
 - [Idiomas](#idiomas)
 - [Experiência profissional por ano](#experiência-profissional-por-ano)
-- [Suporte ou Contato](#suporte-ou-contato) 
-
+- [Suporte ou Contato](#suporte-ou-contato)
 
 ## Perfil e experiência profissional
 
-* **Atualmente exerço o cargo de Policial Federal** (*Agente de Polícia Federal*) na Superintendência da Polícia Federal na Paraíba sendo __Chefe do Núcleo de Tecnologia da Informação__ de 2024-até hoje (tendo sido substituto de 2023 a 2024) além de ser __chefe_substituto__ da __Comunicação Social__ do mesmo órgão (CS) desde 2023 até hoje.
-* Fui **Chefe do Núcleo de Tecnologia da Informação** da _Polícia Federal no Acre_ desde **2011 até 2022**. Foi **chefe da Comunicação Social da Polícia Federal no Acre de 2010 até 2022**.
-* **Atualmente é professor** das disciplinas _Programação Orientada a Objetos_, _Programação Web_, _Estruturas de Dados I e II_, _Linguagem de Programação_, _Programação de Computadores_, _Aplicações para a Internet_ e _Técnicas de Desenvolvimento de Algoritmos_ dos cursos de **Ciência da Computação**, **Análise e Desenvolvimento de Sistemas** e **Sistemas para Internet** da **Unipê - Centro Universitário de João Pessoa** na Paraíba. 
-* **Fui professor** das disciplinas de __Estrutura de Dados__, __Matemática e Lógica Computacional__, __Programação Orientada a Objetos__, __Fundamentos de Programação e Algoritmos__, __POO para a Web__, __Gestão de TI__, __Estatística Computacional__, __Análise e Projeto Orientado a Objetos__, __Fundamentos de Sistemas de Informação__, __Empreendedorismo__ e __Linguagem de Programação__ nos cursos de __Sistemas de Informação, Redes de Computadores, Análise e Desenvolvimento de Sistemas e CST em Estética e Cosmética__ do [Centro Educacional Uninorte](https://www.google.com/url?q=https%3A%2F%2Fwww.uninorteac.edu.br%2F&sa=D&sntz=1&usg=AFQjCNEoyXtfhPLO0bNokcS3khzSjB_CtA)
-(além de já ter ministrado no mesmo Centro universitário, em 2007, as disciplinas de __Algoritmos__ e __Álgebra Relacional__). 
-* **Fui Professor** de __Perícia Forense Computacional__ e __Segurança de Sistemas Computacionais__ no curso de __Pós-Graduação em Computação Forense__ do [Centro Educacional Uninorte](https://www.google.com/url?q=https%3A%2F%2Fwww.uninorteac.edu.br%2F&sa=D&sntz=1&usg=AFQjCNEoyXtfhPLO0bNokcS3khzSjB_CtA).(2020-2021)
-* *Tenho experiência* na área de *Ciência da Computação*, com ênfase em *Sistemas de Informação, Programação, Algoritmos, Estruturas de Dados, Matemática e Complexidade Computacional*. 
-* Tem *experiência com desenvolvimento, implantação e análise de soluções de TI em âmbito empresarial e governamental* já tendo participado e liderado projetos de *desenvolvimento, implantação, gestão e modificação de sistemas* nas mais diversas plataformas utilizando *tecnologias livres e proprietárias* para as mais diversas arquiteturas como **Linux, Windows e Solaris** (Unix-like/POSIX). 
-* Tenho *bastante experiência* em **didática** sendo professor há mais de duas décadas (e de nível superior desde 2007). 
-* Já fui professor, durante esse período, de **Informática, Matemática, História, Redação, Organização de Empresas, Inglês, Programação, Algoritmos e Álgebra, Webdesign com habilitação em HTML, Dreamweaver, Flash, Fireworks e Publicação na Web** além de professor das disciplinas de **Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informáticas Básica e Avançada** do __*Curso Técnico em Manutenção e Hardware da Contil Informática*__. 
-* Possuo *Conhecimento e experiência* em **implantação/gerenciamento (remoto e console) de soluções corporativas em ambiente Windows baseadas no Active Directory, incluindo o gerenciamento/manutenção e consolidação do domínio local da Polícia Federal-Acre** (2011-2013). 
-* *Possuo conhecimento* (prático e didático) e experiência nas linguagens de Programação: **C/C++, Java, C#, Python (e Django), Ruby (e Rails), VBA - Visual Basic for Applications, Delphi, Visual Basic e PHP**, além de __conhecimentos avançados__ de **Linux, HTML/CSS, Javascript, XML e Json, e Design** desenvolvendo *soluções acadêmicas, profissionais e práticas em todas as linguagens citadas* sendo, portanto, desenvolvedor "full stack". 
+* **Atualmente exerço o cargo de Policial Federal** (*Agente de Polícia Federal*) na Superintendência da Polícia Federal na Paraíba, sendo **Chefe do Núcleo de Tecnologia da Informação** (2024–atual, após atuar como substituto de 2023 a 2024), além de atuar como **chefe substituto da Comunicação Social** (CS) do mesmo órgão desde 2023.
+* Fui **Chefe do Núcleo de Tecnologia da Informação** da *Polícia Federal no Acre* de **2011 a 2022** e **Chefe da Comunicação Social da Polícia Federal no Acre** de **2010 a 2022**.
+* **Atualmente sou professor** das disciplinas *Programação Orientada a Objetos*, *Programação Web*, *Estruturas de Dados I e II*, *Linguagem de Programação*, *Programação de Computadores*, *Aplicações para a Internet* e *Técnicas de Desenvolvimento de Algoritmos* nos cursos de **Ciência da Computação**, **Análise e Desenvolvimento de Sistemas** e **Sistemas para Internet** do **Unipê – Centro Universitário de João Pessoa** na Paraíba (2022–atual).
+* **Fui professor** das disciplinas de *Estrutura de Dados*, *Matemática e Lógica Computacional*, *Programação Orientada a Objetos*, *Fundamentos de Programação e Algoritmos*, *POO para a Web*, *Gestão de TI*, *Estatística Computacional*, *Análise e Projeto Orientado a Objetos*, *Fundamentos de Sistemas de Informação*, *Empreendedorismo* e *Linguagem de Programação* nos cursos de **Sistemas de Informação, Redes de Computadores, Análise e Desenvolvimento de Sistemas e CST em Estética e Cosmética** do [Centro Educacional Uninorte](https://www.uninorteac.edu.br/) (2012–2021, além de ter ministrado em 2007 as disciplinas de *Algoritmos* e *Álgebra Relacional*).
+* **Fui professor** de *Perícia Forense Computacional* e *Segurança de Sistemas Computacionais* no curso de **Pós-Graduação em Computação Forense** do [Centro Educacional Uninorte](https://www.uninorteac.edu.br/) (2020–2021).
+* Tenho experiência na área de *Ciência da Computação*, com ênfase em *Sistemas de Informação, Programação, Algoritmos, Estruturas de Dados, Matemática e Complexidade Computacional*.
+* Tenho experiência com desenvolvimento, implantação e análise de soluções de TI em âmbito empresarial e governamental, tendo participado e liderado projetos de *desenvolvimento, implantação, gestão e evolução de sistemas* utilizando *tecnologias livres e proprietárias* para arquiteturas **Linux, Windows e Solaris** (Unix-like/POSIX).
+* Tenho sólida experiência em **didática**, atuando como professor há mais de duas décadas (e no ensino superior desde 2007).
+* Já fui professor de **Informática, Matemática, História, Redação, Organização de Empresas, Inglês, Programação, Algoritmos e Álgebra, Webdesign (HTML, Dreamweaver, Flash, Fireworks e Publicação na Web)**, além de **Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informática Básica e Avançada** no ***Curso Técnico em Manutenção e Hardware da Contil Informática***.
+* Possuo conhecimento e experiência em **implantação e gerenciamento (remoto e console) de soluções corporativas em ambiente Windows baseadas no Active Directory, incluindo o gerenciamento, manutenção e consolidação do domínio local da Polícia Federal no Acre** (2011–2013).
+* Possuo conhecimento prático e didático nas linguagens **C/C++, Java, C#, Python (e Django), Ruby (e Rails), VBA (Visual Basic for Applications), Delphi, Visual Basic, R e PHP**, além de conhecimentos avançados de **Linux, HTML/CSS, JavaScript, XML, JSON e Design**, desenvolvendo soluções acadêmicas e profissionais em todo o ciclo de desenvolvimento (*full stack*).
 
 ## Prêmios recebidos e menções profissionais
 
-* **Vencedor**, juntamente com a equipe de desenvolvedores e programadores/Analistas do CGTI/SEJUSP do *__1º e 2º lugares__*, do **1º Prêmio Inovação de Gestão do Estado do Acre na Área Tecnologia da Informação e Atendimento ao Cidadão**, respectivamente. O prêmio é outorgado às melhores soluções em TI no governo do Acre. A premiação foi: Em primeiro lugar o **Sistema Integrado de Notícias-Crime**(para manutenção de ocorrências policiais e análise) e em **segundo lugar** a __Delegacia Virtual__ para registro de ocorrências policiais pela Web. (2005/2006). 
-* **Vencedor**, junto com a equipe de programadores/Analistas do CGTI/SEJUSP em 1º lugar, do **__2º Prêmio Inovação de Gestão do Estado do Acre na Área Tecnologia da Informação e Atendimento ao Cidadão__** para o Sistema PIC - Pedido de Identificação Criminal. (2006/2007). O prêmio é outorgado às melhores soluções em TI no governo do estado do Acre.
+* **Vencedor**, juntamente com a equipe de desenvolvedores e analistas do CGTI/SEJUSP, do **1º e 2º lugares** do **1º Prêmio Inovação de Gestão do Estado do Acre na Área de Tecnologia da Informação e Atendimento ao Cidadão**: em 1º lugar o **Sistema Integrado de Notícias-Crime** (para registro e análise de ocorrências policiais) e em 2º lugar a **Delegacia Virtual** para registro de ocorrências pela Web (2005/2006).
+* **Vencedor**, junto com a equipe de analistas do CGTI/SEJUSP em 1º lugar, do **2º Prêmio Inovação de Gestão do Estado do Acre na Área de Tecnologia da Informação e Atendimento ao Cidadão** pelo **Sistema PIC – Pedido de Identificação Criminal** (2006/2007).
 
 ## Apresentações de Trabalhos, Conferências ou Palestras
-*	**As Fake News e os mecanismos de detecção automáticos**. *Palestra na TechWeek 2018 – Semana de Informática do Instituto Federal do Acre*. 2018.
-*	**[Fake News e o mito da pós-verdade](https://pt.slideshare.net/edkallenn/fake-news-e-o-mito-da-psverdadepdf)**. *Palestra na II Semana De Tecnologia da Informação, Comunicação e Inovação da Uninorte*. 25 de maio de 2018. Auditório da Uninorte. Acre.
-*	**[Onde estão as mulheres na TI?](https://www.youtube.com/watch?v=bG6y_wodRNM)** *Palestra de abertura da I Semana de Tecnologia da Informação, Comunicação e Inovação da Uninorte/AC.* 2017 – Rio Branco – Acre.
-*	**[Alfabetização Digital](https://pt.slideshare.net/edkallenn/alfabetizao-digital-252135641)** *Palestra de abertura da TechWeek 2017 – Semana de Informática do Instituto Federal do Acre*. 2017.
-*	**[Segurança da informação: proteção ou transtorno?](https://www.slideshare.net/edkallenn/palestra-segurana-da-informao-proteo-ou-transtorno)** *Palestra na EMBRAPA/ACRE. Semana da Segurança de Informação*. 2016. Rio Branco – Acre
-*	**“Minha Trajetória Profissional”.** *Feira de Informação Profissional. Palestra em evento ocorrido na Fundação Bradesco.* Rio Branco, Acre em 16/09/2016.
-*	**[A matemática de tudo](https://pt.slideshare.net/edkallenn/a-matemtica-de-tudo-edkallenn-lima)**. *Palestra apresentada na abertura da Semana da Matemática da Escola de Segundo Grau, Kairala José Kairala (KJK)* em Brasiléia-Acre. 2008.
+
+* **As Fake News e os mecanismos de detecção automáticos.** *Palestra na TechWeek 2018 – Semana de Informática do Instituto Federal do Acre.* 2018.
+* **[Fake News e o mito da pós-verdade](https://pt.slideshare.net/edkallenn/fake-news-e-o-mito-da-psverdadepdf).** *Palestra na II Semana de Tecnologia da Informação, Comunicação e Inovação da Uninorte.* 25 de maio de 2018. Auditório da Uninorte, Acre.
+* **[Onde estão as mulheres na TI?](https://www.youtube.com/watch?v=bG6y_wodRNM)** *Palestra de abertura da I Semana de Tecnologia da Informação, Comunicação e Inovação da Uninorte/AC.* 2017 – Rio Branco, Acre.
+* **[Alfabetização Digital](https://pt.slideshare.net/edkallenn/alfabetizao-digital-252135641).** *Palestra de abertura da TechWeek 2017 – Semana de Informática do Instituto Federal do Acre.* 2017.
+* **[Segurança da informação: proteção ou transtorno?](https://pt.slideshare.net/edkallenn/palestra-segurana-da-informao-proteo-ou-transtorno)** *Palestra na EMBRAPA/ACRE – Semana da Segurança de Informação.* 2016 – Rio Branco, Acre.
+* **“Minha Trajetória Profissional”.** *Feira de Informação Profissional – Fundação Bradesco.* Rio Branco, Acre, em 16/09/2016.
+* **[A matemática de tudo](https://pt.slideshare.net/edkallenn/a-matemtica-de-tudo-edkallenn-lima).** *Palestra de abertura da Semana da Matemática da Escola Estadual Kairala José Kairala (KJK).* Brasiléia, Acre, 2008.
 
 ## Produção Bibliográfica
 
 ### Livros publicados:
-* **Introdução a R para Estatística e Data Science.** 1. ed. São Paulo. Amazon Serviços de Varejo do Brasil LTDA, 2023. v. 1. 157p. ISBN (Edição Digital): B0CLZ2NWHV. [Link para o livro](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Estat%C3%ADstica-Science-Aprenda-Sozinho-ebook/dp/B0CLZ2NWHV/).
-*	**Expressões Regulares: Conceitos, Usos e Aplicações na Web.** 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2020. v. 1. 70p. ISBN: 9798635708750. ASIN (Edição digital): B086XMJ4B9. [Link para o livro](https://www.amazon.com.br/Express%C3%B5es-Regulares-Conceitos-Aplica%C3%A7%C3%B5es-Aprenda-ebook/dp/B086XMJ4B9)
-*	**Análises e Inovações Sociais e Humanas**.1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2024. v. 1. 483p. *Organizado por Alfredo Rangel Ribeiro e Markus Samuel Leite Norat*. ISBN-10: 658618374X. ISBN-13: 978-6586183740. [Link para o livro](https://editoranorat.com.br/analises-e-inovacoes-sociais-e-humanas/). O texto deste livro é o primeiro, "A SEMÂNTICA DA INFORMAÇÃO: DADO, CONHECIMENTO E COMPETÊNCIA EM FOCO".
-  
-### Textos em jornais de notícias/revistas:
+* **Cartilha de Python & Inteligência Artificial.** Amazon Serviços de Varejo do Brasil LTDA. ASIN (Edição Digital): B0DJD9XJPT. [Link para o livro](https://www.amazon.com.br/CARTILHA-PYTHON-Intelig%C3%AAncia-Artificial-Portuguese/dp/B0DJD9XJPT/).
+* **Introdução a R para Estatística e Data Science.** 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2023. v. 1. 157 p. ASIN (Edição Digital): B0CLZ2NWHV. [Link para o livro](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Estat%C3%ADstica-Science-Aprenda-Sozinho-ebook/dp/B0CLZ2NWHV/).
+* **Expressões Regulares: Conceitos, Usos e Aplicações na Web.** 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2020. v. 1. 70 p. ISBN: 9798635708750. ASIN (Edição Digital): B086XMJ4B9. [Link para o livro](https://www.amazon.com.br/Express%C3%B5es-Regulares-Conceitos-Aplica%C3%B5es-Aprenda-ebook/dp/B086XMJ4B9).
+* **Análises e Inovações Sociais e Humanas.** 1. ed. Editora Norat, 2024. v. 1. 483 p. *Organizado por Alfredo Rangel Ribeiro e Markus Samuel Leite Norat.* ISBN-10: 658618374X. ISBN-13: 978-6586183740. [Link para o livro](https://editoranorat.com.br/analises-e-inovacoes-sociais-e-humanas/). Capítulo de abertura: *"A Semântica da Informação: Dado, Conhecimento e Competência em Foco"*.
 
-*	**TI: A aliada invisível na segurança pública.** Livro: MATEMÁTICA E AS TECNOLOGIAS DA INFORMAÇÃO, p. 1 - 1, 06 set. 2011.[Link para o artigo na web](http://matematicadainformacao.blogspot.com/2011/09/ti-aliada-invisivel-na-seguranca.html)
-*	**Colunista no jornal "A Tribuna do Acre"**. [Exemplo de texto](https://atribunadoacre.com.br/artigo-brasil-ingovernavel-entre-a-sabotagem-interna-e-os-interesses-plutocraticos/).
+### Textos em jornais de notícias/revistas:
+* **TI: A aliada invisível na segurança pública.** *Matemática e as Tecnologias da Informação*, 06 set. 2011. [Link para o artigo na web](https://matematicadainformacao.blogspot.com/2011/09/ti-aliada-invisivel-na-seguranca.html).
+* **Colunista no jornal "A Tribuna do Acre".** [Exemplo de artigo](https://www.atribunadoacre.com.br/artigo-brasil-ingovernavel-entre-a-sabotagem-interna-e-os-interesses-plutocraticos/).
 
 ### Demais trabalhos bibliográficos:
-
-1. **LIMA, E. S.** Aplicação de Mineração de Dados e Aprendizagem de Máquina na Detecção de Conflitos Diretos entre Políticas de Controle de Acesso. Janeiro de 2021. (Tese de Mestrado). [Link para o texto completo](https://www.researchgate.net/publication/383823025_Aplicacao_de_Mineracao_de_dados_e_Aprendizagem_de_Maquina_na_deteccao_de_conflitos_diretos_entre_politicas_de_controle_de_acesso_Application_of_Data_Mining_and_Machine_Learning_in_the_detection_of_dir).
-
-
-2. **SILVA, M. ; OLIVEIRA, A. ; VIEIRA, V. ; LIMA, E. S. Problemas Matemáticos de Xadrez: Caracterizando o Problema de Dominação.** 2017 (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/301282933_Problemas_Matematicos_de_Xadrez_Caracterizando_o_Problema_de_Dominacao)
-
-
-
-3. **LIMA, E. S.** Os Desenvolvedores Realmente Usam Testes no Desenvolvimento Ágil? Maio de 2018. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/383823073_Os_desenvolvedores_realmente_usam_testes_no_desenvolvimento_agil_Do_developers_really_use_testing_in_agile_distributed_development_A_survey).
-
+1. **LIMA, E. S.** *Aplicação de Mineração de Dados e Aprendizagem de Máquina na Detecção de Conflitos Diretos entre Políticas de Controle de Acesso.* Janeiro de 2021. (Dissertação de Mestrado). [Link para o texto completo](https://www.researchgate.net/publication/383823025_Aplicacao_de_Mineracao_de_dados_e_Aprendizagem_de_Maquina_na_deteccao_de_conflitos_diretos_entre_politicas_de_controle_de_acesso_Application_of_Data_Mining_and_Machine_Learning_in_the_detection_of_dir).
+2. **SILVA, M.; OLIVEIRA, A.; VIEIRA, V.; LIMA, E. S.** *Problemas Matemáticos de Xadrez: Caracterizando o Problema de Dominação.* 2017. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/301282933_Problemas_Matematicos_de_Xadrez_Caracterizando_o_Problema_de_Dominacao).
+3. **LIMA, E. S.** *Os Desenvolvedores Realmente Usam Testes no Desenvolvimento Ágil?* Maio de 2018. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/383823073_Os_desenvolvedores_realmente_usam_testes_no_desenvolvimento_agil_Do_developers_really_use_testing_in_agile_distributed_development_A_survey).
 
 ## Links Importantes
 
-* [Meu curriculum Lattes](http://lattes.cnpq.br/3469088081618413)
-* [Meu perfil no LinkdIn](https://www.linkedin.com/in/edkallenn/)
-* [Minhas apresetações no SlideShare](https://pt.slideshare.net/edkallenn/presentations)
-* [Meu Twitter](https://twitter.com/edkallenn)
-* [Meu Github](https://github.com/ed1rac)
-* [Meu blog no Wordpress](https://professored.wordpress.com/)
+* [Meu Currículo Lattes](https://lattes.cnpq.br/3469088081618413)
+* [Meu perfil no LinkedIn](https://www.linkedin.com/in/edkallenn/)
+* [Minhas apresentações no SlideShare](https://pt.slideshare.net/edkallenn/presentations)
+* [Meu perfil no X (antigo Twitter)](https://x.com/edkallenn)
+* [Meu GitHub pessoal (`ed1rac`)](https://github.com/ed1rac) · [Organização no GitHub (`edkallenn`)](https://github.com/edkallenn)
+* [Meu blog no WordPress](https://professored.wordpress.com/)
 * [Meu blog: Eu li nos livros](https://eulinoslivros.tumblr.com/)
 * [Meu blog no Medium](https://edkallenn.medium.com/)
 * [Meu Facebook](https://www.facebook.com/edkallenn)
-* [Meu Podcast: Universo Literário](Também disponível no [Spotify](https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1), [Apple Podcasts](https://podcasts.apple.com/br/podcast/universo-liter%C3%A1rio/id1471443825) e [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkLm1lZ2Fmb25vLmhvc3QvdW5pdmVyc28tbGl0ZXJhcmlv).
+* **Meu Podcast: Universo Literário** — Disponível no [Spotify](https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1). *(Apple Podcasts indisponível e Google Podcasts descontinuado).*
 
 ## Grau de Instrução
 
-*	**Mestre em Ciência da Computação. Universidade Federal do Acre, UFAC**. *Projeto: “Mineração de dados e aprendizagem de máquina na detecção de conflitos diretos e indiretos entre políticas de controle de acesso”*. Orientação da Dra. Laura Costa Sarkis. 2021. [Link aqui](https://ed1rac.github.io/Dissertacao-Ed/)
-*	**Pós-Graduado, lato sensu, em Gerência de Bancos de Dados** (Carga Horária: 360h). Centro Universitário Uninorte. 2020.
-*	**Pós-graduado, lato sensu, em Computação Forense.** (Carga Horária: 360h). Faculdade Barão do Rio Branco, UNINORTE, Brasil. Título da Monografia: *“Perícia Forense em sistemas GNU/LINUX usando programação em shell script”.* Orientadora: [Dra. Andreia Cristiane Stanger. ]((http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4732443D0)).2013-2015.
-*	**Mestrado em Informática pela UFAM** (Universidade Federal do Amazonas – Conceito CAPES 5 – __Incompleto__)
-*	**Participante do X Seminário de Iniciação Científica/PIBIC-CNPq-UFAC**, realizado em Rio Branco entre 02 e 06 de julho/2001, como bolsista do Programa PIBIC 2000/2001, apresentando o *trabalho “Resolução e Implementação de Sistemas Lineares determinados através dos métodos diretos e iterativos utilizando a linguagem C/C++”*, na modalidade de exposição oral e painel.
-*	**Pós-Graduado, lato sensu em “MBA em Desenvolvimento Web” no IESAB - Instituto de Ensino Superior de Barreiras.** 2007. Monografia: *“Expressões Regulares: Conceitos, usos e aplicações na WEB”*. (__incompleto__)
-*	**Bacharel em Sistemas de Informação. UFAC**. 2005. *Título da Monografia: “Tecnologias Client-Side: Paradigma de animação e interatividade na Web”*. Orientador: [Dra. Laura Costa Sarkis](http://lattes.cnpq.br/6846153302568344).2005.
-*	**Discente de Comunicação Social/Jornalismo** (UFAC – __Incompleto__ - Cursado até o 3º ano/4º período).
+* **Mestre em Ciência da Computação — Universidade Federal do Acre (UFAC).** *Projeto: “Mineração de dados e aprendizagem de máquina na detecção de conflitos diretos e indiretos entre políticas de controle de acesso”.* Orientação da Dra. Laura Costa Sarkis. 2021. [Texto e página da dissertação](https://ed1rac.github.io/Dissertacao-Ed/).
+* **Pós-Graduado (lato sensu) em Gerência de Bancos de Dados** (360h). Centro Universitário Uninorte. 2020.
+* **Pós-Graduado (lato sensu) em Computação Forense** (360h). Faculdade Barão do Rio Branco / UNINORTE. Título da Monografia: *“Perícia Forense em sistemas GNU/LINUX usando programação em shell script”.* Orientadora: [Dra. Andreia Cristiane Stanger](https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4732443D0). 2013–2015.
+* **Mestrado em Informática pela UFAM** (Universidade Federal do Amazonas – Conceito CAPES 5 – *Incompleto*).
+* **Participante do X Seminário de Iniciação Científica / PIBIC-CNPq-UFAC** (02 a 06 de julho de 2001), bolsista PIBIC 2000/2001, apresentando o trabalho *“Resolução e Implementação de Sistemas Lineares determinados através dos métodos diretos e iterativos utilizando a linguagem C/C++”*.
+* **MBA em Desenvolvimento Web** (lato sensu) no IESAB – Instituto de Ensino Superior de Barreiras (2007). Monografia: *“Expressões Regulares: Conceitos, usos e aplicações na WEB”* (*Incompleto*).
+* **Bacharel em Sistemas de Informação — UFAC.** 2005. Monografia: *“Tecnologias Client-Side: Paradigma de animação e interatividade na Web”.* Orientadora: [Dra. Laura Costa Sarkis](https://lattes.cnpq.br/6846153302568344).
+* **Discente de Comunicação Social / Jornalismo** (UFAC – *Incompleto* – cursado até o 3º ano / 4º período).
 
 ## Licenças e Certificados
-* [CERTIFICAÇÃO LINUX LPI ESSENTIALS PARTE 1: EVOLUTION AND DISTRIBUTIONS](https://cursos.alura.com.br/certificate/f82c9e45-41cc-4180-a8f6-b379f3b441b3)
-* [CERTIFICAÇÃO LINUX LPI ESSENTIALS PARTE 2: OPEN SOURCE SOFTWARE AND LICENSING](https://cursos.alura.com.br/certificate/19a1c4b0-c440-4036-b019-dbd0a44ef6e6)
-* [SCRUM-Agilidade em seu projeto](https://cursos.alura.com.br/certificate/327cba45-dc2b-4a1d-97fa-d264d6238b68)
+
+* [Certificação Linux LPI Essentials Parte 1: Evolution and Distributions](https://cursos.alura.com.br/certificate/f82c9e45-41cc-4180-a8f6-b379f3b441b3)
+* [Certificação Linux LPI Essentials Parte 2: Open Source Software and Licensing](https://cursos.alura.com.br/certificate/19a1c4b0-c440-4036-b019-dbd0a44ef6e6)
+* [Scrum — Agilidade em seu projeto](https://cursos.alura.com.br/certificate/327cba45-dc2b-4a1d-97fa-d264d6238b68)
 
 ## Entrevistas, mesas redondas, programas e comentários na mídia
+
 * [Especialista dá dicas para evitar golpes virtuais](https://www.youtube.com/watch?v=c8hJfbW-M-I)
-* [Como evitar ser vítima de crimes cibernéticos?2018.](https://www.youtube.com/watch?v=UyzSE7DCiKo)
-* [Chefe de TI da Polícia Federal fala sobre crimes cometidos por meios eletrônicos - Acre TV - Cana 04 - Rede Globo. 2015.](https://www.youtube.com/watch?v=Z9vDN-kSCA0)
-* [Reportagem do Acre TV da Globo (Rede Amazônica) sobre cuidados com redes sem fio públicas onde eu, Edkallenn Lima, sou o entrevistado.2015.](https://www.youtube.com/watch?v=OTD34NqC7Ks)
-* [Deputados e governador do AC têm celulares clonados e Polícia Civil investiga casos. 2020.](https://g1.globo.com/ac/acre/noticia/2020/05/13/deputados-e-governador-do-ac-tem-celulares-clonados-e-policia-civil-investiga-casos.ghtml)
-* [Audiência Publica - CBN Amazônia - Privacidade na Internet - 31/07/2018. 2018. ](https://www.youtube.com/watch?v=Xq2GA9aNtco&t=86s)
-* [Audiência Pública: A tecnologia como meio e não como substituição no processo de ensino aprendizagem.2018.](https://www.youtube.com/watch?v=rYiNE15Kg3E&t=154s)
-* [Audiência Publica - Ensino à Distância: Benefícios e Desafios. 2018.](https://www.youtube.com/watch?v=E9FLF09BgFo&feature=youtu.be)
-* [Veja dicas para aumentar espaço na memória do celular. 2017.](http://g1.globo.com/ac/acre/acre-tv/videos/t/edicoes/v/veja-dicas-para-aumentar-espaco-na-memoria-do-celular/5883578/)
-* [Quase metade dos brasileiros fazem compras pela internet usando o celular, diz pesquisa. 2017.](http://g1.globo.com/ac/acre/acre-tv/videos/t/edicoes/v/quase-metade-dos-brasileiros-fazem-compras-pela-internet-usando-o-celular-diz-pesquisa/6082980/)
-* [Programa "Soltando o Verbo" - entrevista sobre a tecnologia 5G](https://youtu.be/O6Pq-TQcHCM)
+* [Como evitar ser vítima de crimes cibernéticos? (2018)](https://www.youtube.com/watch?v=UyzSE7DCiKo)
+* [Chefe de TI da Polícia Federal fala sobre crimes cometidos por meios eletrônicos — Acre TV, Canal 04, Rede Globo (2015)](https://www.youtube.com/watch?v=Z9vDN-kSCA0)
+* [Reportagem do Acre TV (Rede Amazônica / Globo) sobre cuidados com redes sem fio públicas (2015)](https://www.youtube.com/watch?v=OTD34NqC7Ks)
+* [Deputados e governador do AC têm celulares clonados e Polícia Civil investiga casos — G1 Acre (2020)](https://g1.globo.com/ac/acre/noticia/2020/05/13/deputados-e-governador-do-ac-tem-celulares-clonados-e-policia-civil-investiga-casos.ghtml)
+* [Audiência Pública — CBN Amazônia — Privacidade na Internet (31/07/2018)](https://www.youtube.com/watch?v=Xq2GA9aNtco&t=86s)
+* [Audiência Pública: A tecnologia como meio e não como substituição no processo de ensino-aprendizagem (2018)](https://www.youtube.com/watch?v=rYiNE15Kg3E&t=154s)
+* [Audiência Pública — Ensino à Distância: Benefícios e Desafios (2018)](https://www.youtube.com/watch?v=E9FLF09BgFo&feature=youtu.be)
+* Veja dicas para aumentar espaço na memória do celular — Acre TV / G1 (2017) — *[arquivo indisponível no Globoplay]*.
+* Quase metade dos brasileiros fazem compras pela internet usando o celular, diz pesquisa — Acre TV / G1 (2017) — *[arquivo indisponível no Globoplay]*.
+* [Programa "Soltando o Verbo" — entrevista sobre a tecnologia 5G](https://www.youtube.com/watch?v=O6Pq-TQcHCM)
 
 ## Experiência de voluntariado
-### Líder da RedeOusadia - a Rede de Jovens da IAA (Igreja Apostólica Acreana) entre 2011-2018
+
+### Líder da RedeOusadia — Rede de Jovens da IAA (Igreja Apostólica Acreana) entre 2011–2018
 
 **Atividades desenvolvidas:**
 * Pregação/preleção semanal
-* Conselheiro e Acompanhamento psicológico e espiritual
+* Conselheiro e acompanhamento psicológico e espiritual
 * Serviços sociais e espirituais
-* Coleta e distribuição de roupas e acessórios
-* Coleta e distribuição de brinquedos
-* Coleta e distribuição de alimentos
-* Acompanhamento pessoal
-* Atividades lúdicas com a juventude da igreja
+* Coleta e distribuição de roupas, acessórios, brinquedos e alimentos
+* Acompanhamento pessoal e atividades lúdicas com a juventude da igreja
 
 ### Colunista da rádio CBN Amazônia
-* Articulista semanal na CBN Amazônia 98.1 com a coluna "Universo Literário" com dicas de Literatura e Cultura.
-* Período: de 2019 até hoje.
-* [Link de uma coluna](https://cbnamazonia.com/cidades/rio-branco/universo-literario-1-3)
+* Articulista semanal na CBN Amazônia 98.1 com a coluna "Universo Literário", com dicas de Literatura e Cultura (desde 2019).
+* [Exemplo de coluna](https://cbnamazonia.com/rio-branco/universo-literario-1-3)
 
-## Meus projetos 
-- [Minha dissertação de mestrado](https://ed1rac.github.io/Dissertacao-Ed/)
-- [Aulas de Estruturas de Dados](http://ed1rac.github.io/AulasEstruturasDados/)
-- [Aulas de Linguagem de Programação(em Python, C e Java)](http://ed1rac.github.io/Aulas-de-Java-da-Uninorte/)
-- [Aulas de POO em Java](https://ed1rac.github.io/POO-2017-2-Java/)
-- [Minicurso de Python](http://ed1rac.github.io/Mini-Curso-de-Python-3.0/)
+## Meus projetos
+
+*(Repositórios hospedados no GitHub pessoal [`@ed1rac`](https://github.com/ed1rac); a conta [`@edkallenn`](https://github.com/edkallenn) atua como organização no GitHub. Portfólio completo em [ed1rac.github.io/ed1rac](https://ed1rac.github.io/ed1rac/).)*
+
+* **[TV Corporativa Multi-Zonas](https://ed1rac.github.io/tv-corporativa/)** ([Repositório](https://github.com/ed1rac/tv-corporativa)) — Sistema de Digital Signage Multi-Zonas com vídeos contínuos, clima, RSS em tempo real, chamada de senhas por voz (TTS), PWA Offline-First e Docker (Node.js/TS & Go).
+* **[NexoMD](https://ed1rac.github.io/nexo-md/)** ([App Web](https://nexomarkdown.vercel.app/) · [Repositório](https://github.com/ed1rac/nexo-md)) — Editor de Markdown moderno, rápido e seguro com arquitetura Híbrida Dual-Runtime (Rust + Tauri v2 + Vue 3 + TypeScript).
+* **[GigaDownloader](https://ed1rac.github.io/GigaDownloader/)** ([Repositório](https://github.com/ed1rac/GigaDownloader)) — Aplicativo desktop leve e multiplataforma com interface gráfica (Python, yt-dlp, CustomTkinter) para download de vídeos e áudios.
+* **[Visualizador de Estruturas de Dados](https://ed1rac.github.io/Visualizador-de-Estruturas-de-Dados/)** ([Repositório](https://github.com/ed1rac/Visualizador-de-Estruturas-de-Dados)) — Visualizador estático e interativo de algoritmos e estruturas de dados (v2.2.0).
+* **[Projeto de Aprendizado de Máquina (IA)](https://ed1rac.github.io/projeto-ML/)** ([Repositório](https://github.com/ed1rac/projeto-ML)) — Experimentos práticos e notebooks aplicados a Machine Learning.
+* **[Minha dissertação de mestrado (UFAC)](https://ed1rac.github.io/Dissertacao-Ed/)** ([Repositório](https://github.com/ed1rac/Dissertacao-Ed))
+* **[Unipê — Laboratório de Estruturas de Dados](https://ed1rac.github.io/unipe-estruturas-dados/)** ([Repositório](https://github.com/ed1rac/unipe-estruturas-dados)) — Ambiente Codespaces pré-configurado com Docker, C, C++, Python e Java.
+* **[Aulas de Estruturas de Dados](https://ed1rac.github.io/AulasEstruturasDados/)** ([Repositório](https://github.com/ed1rac/AulasEstruturasDados))
+* **[Programação Web & Aplicações para Internet (Unipê)](https://ed1rac.github.io/programacaoweb/)** ([Repositório](https://github.com/ed1rac/programacaoweb))
+* **[Aulas de Linguagem de Programação (em Python, C e Java)](https://ed1rac.github.io/Aulas-de-Java-da-Uninorte/)** ([Repositório](https://github.com/ed1rac/Aulas-de-Java-da-Uninorte))
+* **[Aulas de POO em Java](https://ed1rac.github.io/POO-2017-2-Java/)** ([Repositório](https://github.com/ed1rac/POO-2017-2-Java))
+* **[Minicurso de Python 3.0](https://ed1rac.github.io/Mini-Curso-de-Python-3.0/)** ([Repositório](https://github.com/ed1rac/Mini-Curso-de-Python-3.0))
+* **[Algoritmos em Python](https://ed1rac.github.io/Algoritmos-Python/)** ([Repositório](https://github.com/ed1rac/Algoritmos-Python))
+* **[UNPCODE — Ambiente Didático Multilíngue](https://ed1rac.github.io/unpcode/)** ([Repositório](https://github.com/ed1rac/unpcode))
+* **[Beber Água — Lembrete de Hidratação](https://ed1rac.github.io/beber_agua/)** ([Repositório](https://github.com/ed1rac/beber_agua))
 
 ## Cursos, estágios e Seminários
-*	XLVIII Curso de Formação Profissional de Agente de Polícia Federal (regional). (Carga horária: 830h). Academia Nacional de Polícia. Polícia Federal, PF, Brasil. 2007.
-*	Curso de Combate ao Abuso Sexual Infantojuvenil pela Internet e Crimes Conexos.  Academia Nacional de Polícia. Polícia Federal, PF, Brasil. 2022.2. 24 de maio a 20 de junho de 2022. 30 horas.
-*	Formação "Java e Spring Boot". 34 horas. Alura Cursos online de tecnologia.
-*	Formação "Integre aplicações Java com Banco de Dados". 30 horas. Alura Cursos online de tecnologia.
-*	Formação "Aprenda a programar em Java com Orientação a Objetos". 39 horas. Alura Cursos online de tecnologia.	
-*	IV Curso da Ferramenta Oracle Application Express (Apex) - Módulo Básico. 27 a 31 de março de 2023. Academia Nacional de Polícia. Polícia Federal, PF, Brasil. 40 horas.
-*	Encontro de Gestores e Investigadores de Crimes Relacionados a Abuso Sexual Infantil. Edifício-sede da Polícia Federal. Brasília-DF, PF, Brasil. 40 horas.
-*	Curso de Suprimento de fundos. Academia Nacional de Polícia. Polícia Federal, PF, Brasil. 2022. 60 horas.
-*	Curso de Aperfeiçoamento Profissional para Classe Especial - APF - Turma 1/2017. (Carga horária: 180h). Polícia Federal. De 06/03/2017 a 30/06/2017. 
-*	Curso Básico de Combate a Crimes Cibernéticos - 2018.01. Carga horária: 60 horas. Academia Nacional de Polícia. Polícia Federal, DPF, Brasil, 2018. De 07 de agosto a 03 de setembro de 2018. 
-*	Curso de Fraudes Eletrônicas e Crimes de Alta Tecnologia – Região Norte e Centro-Oeste oferecido pela ANP (Academia Nacional de Polícia) em Brasília-DF de 30/03/2009 a 03/04/2009.
-*	II Curso de Técnicas de Investigação na área de Crimes Cibernéticos via Rede Mundial de Computadores oferecido pela ANP (Academia Nacional de Polícia) em Brasília-DF de 17 a 21 de novembro de 2008.
-*	Curso de Formação de Tutores - 2018.02. Academia Nacional de Polícia. Polícia Federal. De 08/05/2018 a 04/06/2018. 60 horas.
-*	Curso sobre a Metodologia de Gerenciamento de Projetos Utilizando Metodologia ÁGIL. Academia Nacional de Polícia. Polícia Federal. De 24 de agosto a 31 de outubro de 2021. 10 horas.
-*	Curso Básico sobre o Banco de Perfis Genéticos e a Legislação Aplicada.  25 de janeiro a 25 de abril de 2022. 50 horas. Academia Nacional de Polícia. Polícia Federal. Brasil. 
-*	Curso de Análise de Inteligência Policial e Equipamentos Discretos. (Carga horária: 82h). Academia Nacional de Polícia. Departamento de Polícia Federal, DPF, Brasil.
-*	II Treinamento de técnicas de busca e apreensão de material de informática em operações de combate à pornografia envolvendo criança ou adolescente. Academia Nacional de Polícia. Polícia Federal. 16 h. Brasília. DF
-*	Redes Neurais Artificiais em Python. 2020. 8hrs. Udemy. IA Expert Academy.
-*	Redes Neurais. Deep Learning com PyTorch. 2020. 6hrs. Alura Cursos online de tecnologia.
-*	Treinando uma Rede Neural: Deep Learning com PyTorch. 2020. 8hrs. Alura Cursos online de tecnologia.
-*	C# I: Fundamentos da linguagem (de 14/06/2016 a 08/02/2018) 12hrs. Alura Cursos online de tecnologia.
-*	Java I: Primeiros passos (de 14/06/2016 a 19/06/2016). 12hrs. Alura Cursos online de tecnologia.
-*	Java II: Orientação a Objetos (de 20/06/2016 a 11/07/2016). 12hrs. Alura Cursos online de tecnologia.
-*	Java III: Principais APIs e bibliotecas (de 11/07/2016 a 30/06/2017). 12hrs. Alura Cursos online de tecnologia.
-*	Java OO: Introdução à Orientação a Objetos. 2020. 8hrs. Alura Cursos online de tecnologia.
-*	Git: Controle e compartilhe seu código (de 14/06/2016 a 01/04/2017). 16hrs. Alura Cursos online de tecnologia.
-*	Python 3: Intrpdução à nova versão da Linguagem. 2020. 12 hrs. Alura Cursos online de tecnologia.
-*	Python 2: Programando com a linguagem (de 20/06/2016 a 04/07/2016). 16hrs. Alura Cursos online de tecnologia.
-*	MongoDB: uma alternativa aos bancos de dados relacionais tradicionais (de 18/04/2019 a 27/07/2020). 6hrs. Alura Cursos online de tecnologia.
-*	Ruby I: Introdução a lógica de programação com jogos (de 13/06/2016 a 16/06/2016). 12hrs. Alura Cursos online de tecnologia.
-*	Linux II: Programas, processos e pacotes (de 14/06/2016 a 24/03/2017). 8hrs. Alura Cursos online de tecnologia.
-*	Linux I: Conhecendo e utilizando o terminal (de 14/06/2016 a 03/07/2016). 4hrs. Alura Cursos online de tecnologia.
-*	Vagrant: Automatização e implementação de entrega contínua (de 30/03/2017 a 08/04/2017). 8hrs. Alura Cursos online de tecnologia.
-*	Docker: Criando containers sem dor de cabeça (de 03/01/2018 a 08/02/2018). 10hrs. Alura Cursos online de tecnologia.
-*	Javascript: Programando a Orientação a Objetos (de 27/08/2021 a 30/09/2021). 10hrs. Alura Cursos online de tecnologia.
-*	Certificação Linux LPI Essentials parte 1: Evolution and Distributions (de 24/03/2017 a 30/03/2017). 8hrs. Alura Cursos online de tecnologia.
-*	Certificação Linux LPI Essentials parte 2: Open Source Software and Licensing (de 03/07/2017 a 06/07/2017). 8hrs. Alura Cursos online de tecnologia.
-*	Scrum: Agilidade em seu projeto (de 24/11/2016 a 21/03/2017). 10hrs. Alura Cursos online de tecnologia.
-*	C I: Introdução à Linguagem das Linguagens (de 14/06/2016 a 09/09/2016). 8hrs. Alura Cursos online de tecnologia.
-*	UML: Modelagem de soluções. 2021. 8hrs. Alura Cursos online de tecnologia.
-*	HTML e CSS: Os seus primeiros passos (de 09/09/2016 a 23/09/2016). 20hrs. Alura Cursos online de tecnologia.
-*	Empreendedorismo: da ideia ao plano de negócios (de 15/08/2017 a 18/11/2017). 20hrs. Alura Cursos online de tecnologia.
-*	COBIT 5 Foundations: Introdução a Governança Corporativa. 14 Horas. 2018. Alura Cursos online de tecnologia. 
-*	Curso de Lógica de programação e linguagem C - treinamento essencial. 90 horas. iMastersPRO Cursos Online. 2016.
-*	Curso de Desenvolvimento de Jogos com HTML5. (Carga horária: 45h). iMasters Cursos Online. 2016.
-*	Curso de “PHP Orientado a Objetos”. iMasters Cursos Online. Fevereiro de 2013. 
-*	Curso de “Introdução ao Java”. iMasters Cursos Online. 2015.
-*	Curso de “PHP Formulários e listagem com Jquery”. iMasters Cursos Online. 2015
-*	Desenvolvimento de Jogos para dispositivos móveis em JAVA e COCOS2D. iMasters Cursos Online. 2015.
-*	Curso de Introdução ao Active Directory. MVA. 2013.
-*	Curso de HTML5 – Homologado pelo W3C. MVA. 2013.
-*	Curso de “Configurando o Windows 7: Exame 70-680”. MVA. 2013.
-*	Curso de PHP/MySQL oferecido pelo Colégio Dom Pedro, instrutor – Fernando Anselmo (conhecido autor de 15 livros de informática – perfil dele no LinkedIn: https://www.linkedin.com/in/fernando-anselmo-bb423623/). 2005
-*	Curso de Redes Wireless oferecido pela empresa Tesla Tecnologia Ltda. 2005
-*	Curso de HTML. iPED. 2004. 30 horas.
-*	Curso de Operador de microcomputador na empresa Compuservice´s Informática (MSDOS, Windows 95, Word, Excel, PowerPoint e Access). 1995.
-*	Estágio remunerado por 06 meses na empresa CONTAB - Contabilidade Brasiléia Ltda. (1998): – (68)3546-3260.
-*	Curso de Operador de Microcomputador. IPD, MSDOS, Wordstar, Lotus 1-2-3 e Dbase III Plus Programado. Delta Informática. 1991
+
+* XLVIII Curso de Formação Profissional de Agente de Polícia Federal (regional). (Carga horária: 830h). Academia Nacional de Polícia (ANP), Polícia Federal, 2007.
+* Curso de Combate ao Abuso Sexual Infantojuvenil pela Internet e Crimes Conexos. Academia Nacional de Polícia, Polícia Federal, 24 de maio a 20 de junho de 2022. 30h.
+* Formação "Java e Spring Boot". 34h. Alura Cursos Online de Tecnologia.
+* Formação "Integre aplicações Java com Banco de Dados". 30h. Alura Cursos Online de Tecnologia.
+* Formação "Aprenda a programar em Java com Orientação a Objetos". 39h. Alura Cursos Online de Tecnologia.
+* IV Curso da Ferramenta Oracle Application Express (APEX) — Módulo Básico. 27 a 31 de março de 2023. Academia Nacional de Polícia, Polícia Federal. 40h.
+* Encontro de Gestores e Investigadores de Crimes Relacionados a Abuso Sexual Infantil. Edifício-sede da Polícia Federal, Brasília-DF. 40h.
+* Curso de Suprimento de Fundos. Academia Nacional de Polícia, Polícia Federal, 2022. 60h.
+* Curso de Aperfeiçoamento Profissional para Classe Especial – APF – Turma 1/2017 (180h). Polícia Federal. 06/03/2017 a 30/06/2017.
+* Curso Básico de Combate a Crimes Cibernéticos – 2018.01 (60h). Academia Nacional de Polícia, Polícia Federal, 07/08 a 03/09/2018.
+* Curso de Fraudes Eletrônicas e Crimes de Alta Tecnologia – Região Norte e Centro-Oeste. ANP, Brasília-DF, 30/03/2009 a 03/04/2009.
+* II Curso de Técnicas de Investigação na área de Crimes Cibernéticos via Rede Mundial de Computadores. ANP, Brasília-DF, 17 a 21/11/2008.
+* Curso de Formação de Tutores – 2018.02 (60h). Academia Nacional de Polícia, Polícia Federal, 08/05/2018 a 04/06/2018.
+* Curso sobre Metodologia de Gerenciamento de Projetos Utilizando Metodologia Ágil (10h). Academia Nacional de Polícia, Polícia Federal, 24/08 a 31/10/2021.
+* Curso Básico sobre o Banco de Perfis Genéticos e a Legislação Aplicada (50h). Academia Nacional de Polícia, Polícia Federal, 25/01 a 25/04/2022.
+* Curso de Análise de Inteligência Policial e Equipamentos Discretos (82h). Academia Nacional de Polícia, Polícia Federal.
+* II Treinamento de Técnicas de Busca e Apreensão de Material de Informática em Operações de Combate à Pornografia Envolvendo Criança ou Adolescente (16h). Academia Nacional de Polícia, Brasília-DF.
+* Redes Neurais Artificiais em Python. 2020. 8h. Udemy / IA Expert Academy.
+* Redes Neurais: Deep Learning com PyTorch. 2020. 6h. Alura.
+* Treinando uma Rede Neural: Deep Learning com PyTorch. 2020. 8h. Alura.
+* C# I: Fundamentos da linguagem (2016–2018). 12h. Alura.
+* Java I: Primeiros passos (2016). 12h. Alura.
+* Java II: Orientação a Objetos (2016). 12h. Alura.
+* Java III: Principais APIs e bibliotecas (2016–2017). 12h. Alura.
+* Java OO: Introdução à Orientação a Objetos (2020). 8h. Alura.
+* Git: Controle e compartilhe seu código (2016–2017). 16h. Alura.
+* Python 3: Introdução à nova versão da Linguagem (2020). 12h. Alura.
+* Python 2: Programando com a linguagem (2016). 16h. Alura.
+* MongoDB: uma alternativa aos bancos de dados relacionais tradicionais (2019–2020). 6h. Alura.
+* Ruby I: Introdução à lógica de programação com jogos (2016). 12h. Alura.
+* Linux II: Programas, processos e pacotes (2016–2017). 8h. Alura.
+* Linux I: Conhecendo e utilizando o terminal (2016). 4h. Alura.
+* Vagrant: Automatização e implementação de entrega contínua (2017). 8h. Alura.
+* Docker: Criando containers sem dor de cabeça (2018). 10h. Alura.
+* JavaScript: Programando a Orientação a Objetos (2021). 10h. Alura.
+* Certificação Linux LPI Essentials Parte 1: Evolution and Distributions (2017). 8h. Alura.
+* Certificação Linux LPI Essentials Parte 2: Open Source Software and Licensing (2017). 8h. Alura.
+* Scrum: Agilidade em seu projeto (2016–2017). 10h. Alura.
+* C I: Introdução à Linguagem das Linguagens (2016). 8h. Alura.
+* UML: Modelagem de soluções (2021). 8h. Alura.
+* HTML e CSS: Os seus primeiros passos (2016). 20h. Alura.
+* Empreendedorismo: da ideia ao plano de negócios (2017). 20h. Alura.
+* COBIT 5 Foundations: Introdução à Governança Corporativa (2018). 14h. Alura.
+* Curso de Lógica de Programação e Linguagem C – treinamento essencial (90h). iMastersPRO, 2016.
+* Curso de Desenvolvimento de Jogos com HTML5 (45h). iMasters, 2016.
+* Curso de "PHP Orientado a Objetos". iMasters, fevereiro de 2013.
+* Curso de "Introdução ao Java". iMasters, 2015.
+* Curso de "PHP Formulários e listagem com jQuery". iMasters, 2015.
+* Desenvolvimento de Jogos para dispositivos móveis em JAVA e COCOS2D. iMasters, 2015.
+* Curso de Introdução ao Active Directory. MVA, 2013.
+* Curso de HTML5 – Homologado pelo W3C. MVA, 2013.
+* Curso de "Configurando o Windows 7: Exame 70-680". MVA, 2013.
+* Curso de PHP/MySQL oferecido pelo Colégio Dom Pedro, instrutor [Fernando Anselmo](https://www.linkedin.com/in/fernando-anselmo-bb423623/). 2005.
+* Curso de Redes Wireless oferecido pela empresa Tesla Tecnologia Ltda. 2005.
+* Curso de HTML. iPED. 2004. 30h.
+* Curso de Operador de Microcomputador (MS-DOS, Windows 95, Word, Excel, PowerPoint e Access). Compuservice's Informática, 1995.
+* Estágio remunerado por 6 meses na empresa CONTAB – Contabilidade Brasiléia Ltda. (1998): (68) 3546-3260.
+* Curso de Operador de Microcomputador (IPD, MS-DOS, Wordstar, Lotus 1-2-3 e dBase III Plus Programado). Delta Informática, 1991.
 
 ## Idiomas
-*	Fluente em Inglês e Português (Lido, Escrito e Falado). Inclusive com experiência como professor em ambos os idiomas. 
-*	Fluente em Espanhol (Lido, Escrito e Falado).
+
+* Fluente em Português e Inglês (leitura, escrita e conversação), com experiência docente em ambos os idiomas.
+* Fluente em Espanhol (leitura, escrita e conversação).
 
 ## Experiência profissional por ano
-  *	Atualmente exercendo o cargo de **Policial Federal (Agente de Polícia Federal)** tendo realizado os seguintes serviços por ano:
-    *	**Professor** de _Técnicas de Desenvolvimento de Algoritmos_, _Aplicações para a Internet_, _Estruturas de Dados I_ e _Estruturas de Dados II_. Cursos de _Ciência da Computação e Análise e Desenvolvimento de Sistemas_ no **Centro Universitário de João Pessoa (Unipê)**. (2023)     
-    * Nomeado **chefe-substituto do NTI da Polícia Federal na Paraíba**. (fevereiro de 2023). Lotado na Unidade de Gestão Estratégica da Superintendência da Polícia Federal na Paraíba (fevereiro de 2023)
-    * Lotado no GRCC (Grupo de Repressão a Crimes Cibernéticos) da Superintendência da Polícia Federal em João Pessoa na Paraíba. (todo o ano de 2022 até março de 2023)
-    *	Professor de Programação Orientada a Objetos e Programação Web. Cursos de Ciência da Computação, Sistemas de Informação e Análise e Desenvolvimento de Sistemas no Centro Universitário de João Pessoa (Unipê). (2022)
-    *	Lotado no NTI/PB em João Pessoa; (a partir de março de 2022)
-    *	Chefe do Núcleo de Tecnologia da Informação do Acre de 2012-2021; (na Superintendência Regional da Polícia Federal no Acre)
-    *	Chefe da CS do mesmo órgão (Comunicação Social) de 2012 até hoje. (na Superintendência Regional da Polícia Federal no Acre)
-    *	Investigação/repressão de Crimes Cibernéticos; (na Superintendência Regional da Polícia Federal no Acre)
-    *	Participação em operações policiais diversas; (na Superintendência Regional da Polícia Federal no Acre)
-    *	lotado durante 03 anos em Epitaciolândia-AC onde trabalhei com Repressão à Entorpecentes, Imigração, Segurança Privada, Serviços Institucionais (Armas, Eleições) e Análise Criminal. (de 2007 a 2010)
-  *	Atualmente exercendo o cargo de **Professor, de nível superior**, das disciplinas: (Todas no Centro Universitário UNINORTE em Rio Branco, Acre). (de 2012 até hoje).
-    *	**"Estatística Computacional"** (3º período de Sistemas de Informação - 100% presencial);
-    *	**"Estruturas de Dados"** (4º período de Sistemas de Informação-SI - 100% presencial);
-    *	**"Fundamentos de Programação e Algoritmos"** (1º ano de ADS - "Análise e Desenvolvimento de Sistemas" - 100% EAD);
-    *	**"Lógica e Matemática para Computação"** (1º ano de ADS - Análise e Desenvolvimento de Sistemas - 100% EAD);
-    *	**"Matemática e Lógica para Computação"** (3º período de Sistemas de Informação e CST em Redes de Computadores - 100% presencial);
-    *	**"Programação Orientada a Objetos"** (4º período de SI - 100% presencial);
-    *	**"Programação Orientada a Objetos para a Web"** (6º período de SI- 100% presencial);
-    *	**"Linguagem de Programação"** (2º ano de ADS - Análise e Desenvolvimento de Sistemas - 100% EAD);
-    *	**"Sistemas Operacionais"** (2º ano de ADS - Análise e Desenvolvimento de Sistemas - 100% EAD);
-    *	**"Empreendedorismo"** (3º período de SI; 8º período de Estética e Cosmética e CST em Redes e 8ª período de SI- 100% presencial);
-    *	**"Linguagem de Programação"** (3º período de SI e Redes). 100% presencial.
-    *	**"Fundamentos de SI"** (7º período de SI). 100 % presencial.
-    *	**"Projeto Orientado a Objetos"** (7º período de SI). 100% presencial.
-  * **Professor** das disciplinas: (do **curso de Pós-graduação** em **"Computação Forense"** no Centro Educacional Uninorte - de 2020 a 2021)
-    * Segurança em Sistemas Computacionais e
-    * Perícia Forense Computacional I
-*	**Professor, de nível superior**, das disciplinas "Fundamentos de Programação e Algoritmos" (2º período) e "Estruturas de Dados" (3º período) do Curso de Bacharel em Sistemas de Informação da Faculdade União Educacional do Norte (UNINORTE). 2012 a 2013. 
-*	**Professor, nível superior,** das disciplinas de Algoritmos e Álgebra Relacional na Faculdade União Educacional do Norte (UNINORTE) em 2007, 1º semestre.
-*	**Professor** do Curso de Webdesign com habilitação em HTML, Dreamweaver, Flash, Fireworks e Publicação na SOS Informática em Rio Branco – Acre (1º Semestre de 2007).
-*	**Webmaster e Webdesigner** de diversos sites comerciais na Internet. Com experiência de mais de oito anos no exercício dessas funções. (2004-até hoje).
-*	**Analista de Sistemas do Estado do Acre**, aprovado em concurso Público (4º lugar em 2006) exercendo suas funções no núcleo do CGTI (Centro de Gestão da Tecnologia da Informação)/SEJUSP.(2006-2007).
-*	**Professor** das disciplinas de Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informáticas Básica e Avançada do Curso “Técnico em Manutenção e Hardware” da Contil Informática (Rio Branco – Acre - 2004, 2005, 2006 e 2007).
-*	**Funcionário da SEJUSP-AC** (Secretaria de Justiça e Segurança Pública do Acre) com a função de Policial Civil, prestando serviços no CGTI (Centro de Gestão da Tecnologia de Informação) desenvolvendo diversas soluções de informática implantadas em âmbito técnico e administrativo (mais de 20 soluções que efetivamente agregaram valor à Secretaria e ao CGTI). (2003-2006)
-*	**Funcionário e Consultor de TI**  da   empresa  CONTAB  –   Contabilidade   Brasiléia   – (68) 3546-3260 –, no período de Fev/1992 a Out/1993 e de 1995 até 1998 exercendo as funções de Auxiliar Administrativo (1992-1993; 1995-1998), Gerente de TI (1995-1998) e Consultor de TI (até hoje).
-*	**Professor** de diversos cursos de Informática (DOS, Windows, Word, Excel, Powerpoint, Access, Lógica da Programação e Introdução à Programação em Pascal, C e Delphi) na Compuservice’s Informática. (duração - 11 meses em 1995 e 1996).
-*	**Instrutor** de vários cursos de Informática na Secretaria de Justiça e Segurança Pública. Entre eles: Informática Básica e Avançada (2003, 2004, 2005, 2006 e 2007).
-*	_Conhecimento e experiência_ em implantação/gerenciamento (remoto e console) de soluções corporativas em ambiente Windows baseadas no Active Directory, incluindo o gerenciamento/manutenção e consolidação do domínio local da Polícia Federal-Acre (2011-2013).
-*	_Conhecimento e experiência_ nas linguagens de Programação: C/C++, Java, VBA – Visual Basic for Applications, Delphi, Visual Basic, Javascript e PHP, além de conhecimentos avançados de HTML, CSS, XML, DHTML, Flash e Webdesign desenvolvendo soluções acadêmicas, profissionais e práticas em todas as linguagens citadas.
-*	_Experiência em Aplicativos_ Comerciais como Word, Excel, Access, Dreamweaver, Fireworks, Photoshop e CorelDraw, sendo autor de diversas soluções envolvendo estes aplicativos. Além de conhecimentos avançados dos Sistemas Operacionais DOS, Windows (da versão 3.x ao 10, incluindo as versões NT, 2000 e server 20xx), MacOS (da versão X, “Cheetah” em diante) e LINUX (distribuições Kali, Debian, Backtrack, Arch, Mint, Ubuntu, CentOS, Kurumin, Red Hat, Slack e variantes). Além de UNIX, BSD e variantes UNIX-like.
-*	_Experiência como professor_ particular de Matemática (em níveis fundamental, médio e superior) de Língua Portuguesa (em nível médio), de Redação (níveis médio e pré-vestibular) e História (nível médio). (1998-até hoje).
+
+* **Policial Federal (Agente de Polícia Federal)** (2007–atual):
+  * **Chefe do Núcleo de Tecnologia da Informação (NTI)** da Superintendência Regional da Polícia Federal na Paraíba (2024–atual; chefe substituto em 2023–2024; lotado no NTI/PB desde março de 2022) e **chefe substituto da Comunicação Social (CS)** na Paraíba (2023–atual).
+  * Lotado na Unidade de Gestão Estratégica da SR/PF/PB (a partir de fevereiro de 2023).
+  * Lotado no **GRCC** (Grupo de Repressão a Crimes Cibernéticos) da SR/PF/PB em João Pessoa (2022–março de 2023).
+  * **Chefe do Núcleo de Tecnologia da Informação** da Superintendência Regional da Polícia Federal no Acre (2011–2022) e **Chefe da Comunicação Social (CS)** da Polícia Federal no Acre (2010–2022), além de atuação em investigação/repressão a crimes cibernéticos e operações policiais diversas.
+  * Lotado durante 3 anos em Epitaciolândia-AC, atuando com repressão a entorpecentes, imigração, segurança privada, serviços institucionais e análise criminal (2007–2010).
+* **Professor de Ensino Superior — Centro Universitário de João Pessoa (Unipê)** (2022–atual):
+  * Disciplinas: *Programação Orientada a Objetos*, *Programação Web*, *Estruturas de Dados I e II*, *Linguagem de Programação*, *Programação de Computadores*, *Aplicações para a Internet* e *Técnicas de Desenvolvimento de Algoritmos* (Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas e Sistemas para Internet).
+* **Professor de Ensino Superior e Pós-Graduação — Centro Universitário UNINORTE (Rio Branco, Acre)** (2007; 2012–2021):
+  * Pós-graduação em *Computação Forense* (2020–2021): *Segurança em Sistemas Computacionais* e *Perícia Forense Computacional I*.
+  * Graduação em *Sistemas de Informação*, *ADS*, *Redes de Computadores* e *Estética e Cosmética* (2012–2021): *Estatística Computacional*, *Estruturas de Dados*, *Fundamentos de Programação e Algoritmos*, *Lógica e Matemática para Computação*, *Programação Orientada a Objetos*, *POO para a Web*, *Linguagem de Programação*, *Sistemas Operacionais*, *Empreendedorismo*, *Fundamentos de SI* e *Projeto Orientado a Objetos*. Em 2007 (1º semestre): *Algoritmos* e *Álgebra Relacional*.
+* **Professor** do Curso de Webdesign (HTML, Dreamweaver, Flash, Fireworks) na SOS Informática, Rio Branco – Acre (1º semestre de 2007).
+* **Webmaster e Webdesigner** de diversos sites comerciais na Internet, com mais de 20 anos de experiência (desde 2004).
+* **Analista de Sistemas do Estado do Acre**, aprovado em concurso público (4º lugar em 2006), atuando no núcleo do CGTI/SEJUSP (2006–2007).
+* **Professor** das disciplinas de *Introdução ao Processamento de Dados*, *Organização de Empresas*, *Inglês Técnico* e *Informática Básica e Avançada* no Curso Técnico em Manutenção e Hardware da Contil Informática, Rio Branco – Acre (2004–2007).
+* **Servidor da SEJUSP-AC** (Secretaria de Justiça e Segurança Pública do Acre), atuando no CGTI no desenvolvimento de mais de 20 soluções técnicas e administrativas de informática (2003–2006).
+* **Funcionário e Consultor de TI** da empresa CONTAB – Contabilidade Brasiléia (1992–1993; 1995–1998 como Auxiliar Administrativo e Gerente de TI; e consultoria eventual).
+* **Professor** de Informática (DOS, Windows, Office, Lógica de Programação, Pascal, C e Delphi) na Compuservice's Informática (1995–1996) e instrutor de cursos na SEJUSP-AC (2003–2007).
+* **Professor particular** de Matemática (fundamental, médio e superior), Língua Portuguesa, Redação e História (desde 1998).
 
 ## Suporte ou Contato
-### Telefones: 
+
+### Telefones:
 * Trabalho: (83) 3565-8767
 
-### E-mails: 
-* profissional 1: [lima.esl@pf.gov.br](mailto:lima.esl@pf.gov.br)
-* profissional 2: [edkallennl@unipe.edu.br](mailto:edkallennl@unipe.edu.br)
+### E-mails:
+* Institucional (PF): [lima.esl@pf.gov.br](mailto:lima.esl@pf.gov.br)
+* Acadêmico (Unipê): [edkallennl@unipe.edu.br](mailto:edkallennl@unipe.edu.br)
 
 ### Endereços Profissionais:
-*	Centro Universitário UNIPÊ. Rodovia BR-230, KM 22, Água Fria – João Pessoa – PB CEP 58053-000. Telefone: (83) 3003-1189. URL da Homepage:[https://www.unipe.edu.br/](https://www.unipe.edu.br/)
-*	Superintendência da Polícia Federal na Paraíba. Rua Aviador Mário Vieira de Melo, S/Nº. João Agripino. CEP: 58.034-045. João Pessoa - Paraíba.. Telefone: (83) 3565-8802 / 3565-8803 (24 horas). [URL da Homepage](https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/paraiba/superintendencia-regional-da-paraiba)
+* Centro Universitário UNIPÊ. Rodovia BR-230, KM 22, Água Fria – João Pessoa – PB, CEP 58053-000. Telefone: (83) 3003-1189. [Site oficial da Unipê](https://www.unipe.edu.br/)
+* Superintendência da Polícia Federal na Paraíba. Rua Aviador Mário Vieira de Melo, S/Nº, João Agripino, CEP 58034-045, João Pessoa – PB. Telefone: (83) 3565-8802 / 3565-8803 (24 horas). [Site oficial da SR/PF/PB](https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/paraiba/superintendencia-regional-na-paraiba)
 
 ### Outros contatos e redes sociais
 
-[![Twitter: Edkallenn](https://img.shields.io/twitter/follow/edkallenn?style=social)](https://twitter.com/edkallenn)
-[![Linkedin: Edkallenn](https://img.shields.io/badge/-edkallenn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/edkallenn/)](https://www.linkedin.com/in/edkallenn/)
-[![Medium: Edkallenn](https://aleen42.github.io/badges/src/medium.svg)](https://medium.com/@edkallenn)
-[![GitHub Edkallenn](https://img.shields.io/github/followers/edkallenn?label=follow&style=social)](https://github.com/edkallenn)
-[![Facebook: Edkallenn](https://img.shields.io/badge/Follow-%40edkallenn-blue?style=social&logo=facebook)](http://www.facebook.com/edkallenn)
-[![Instagram: Edkallenn](https://img.shields.io/badge/Follow-%40edkallenn-blue?style=social&logo=instagram)](http://instagram.com/edkallenn)
-[![StackOverflow: Edkallenn](https://img.shields.io/badge/Follow-%40edkallenn-orange?style=social&logo=stackoverflow)](https://stackoverflow.com/users/edkallenn)
-[![YouTube: Edkallenn](https://img.shields.io/badge/Follow-%40edkallenn-red?style=social&logo=youtube)](https://www.youtube.com/@edkallenn)
-[![Slideshare: Edkallenn](https://img.shields.io/badge/Follow-%40edkallenn-blue?style=social&logo=slideshare)](https://pt.slideshare.net/edkallenn/presentations)
-[![Lattes](https://img.shields.io/badge/Lattes-Edkallenn-blue?style=flat-square&logo=cnpq)](http://lattes.cnpq.br/3469088081618413)
+[![X: Edkallenn](https://img.shields.io/badge/X-%40edkallenn-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/edkallenn)
+[![LinkedIn: Edkallenn](https://img.shields.io/badge/LinkedIn-edkallenn-0A66C2?style=flat-square)](https://www.linkedin.com/in/edkallenn/)
+[![Medium: Edkallenn](https://badges.aleen42.com/src/medium.svg)](https://medium.com/@edkallenn)
+[![GitHub Pessoal ed1rac](https://img.shields.io/github/followers/ed1rac?label=GitHub%20%40ed1rac&style=social)](https://github.com/ed1rac)
+[![GitHub Organização edkallenn](https://img.shields.io/badge/GitHub%20Org-edkallenn-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/edkallenn)
+[![Facebook: Edkallenn](https://img.shields.io/badge/Facebook-%40edkallenn-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/edkallenn)
+[![Instagram: Edkallenn](https://img.shields.io/badge/Instagram-%40edkallenn-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/edkallenn)
+[![Stack Overflow PT: ed1rac](https://img.shields.io/badge/Stack%20Overflow%20PT-ed1rac-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://pt.stackoverflow.com/users/71284/ed1rac)
+[![YouTube: Edkallenn](https://img.shields.io/badge/YouTube-%40edkallenn-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@edkallenn)
+[![SlideShare: Edkallenn](https://img.shields.io/badge/SlideShare-edkallenn-0077B5?style=flat-square)](https://pt.slideshare.net/edkallenn/presentations)
+[![Lattes](https://img.shields.io/badge/Lattes-Edkallenn-003366?style=flat-square)](https://lattes.cnpq.br/3469088081618413)
 
-
-
-<h3 align="center"> Você pode me encontrar usando os links abaixo... 👽:</h3>
+<h3 align="center">Você pode me encontrar nos canais abaixo:</h3>
 
 <p align="center">
-
-   <a href="http://twitter.com/edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/twitter/twitter-icon.svg" alt="Edkallenn's Twitter Profile" height="50" width="50">
+  <a href="https://x.com/edkallenn">
+    <img src="https://www.vectorlogo.zone/logos/twitter/twitter-icon.svg" alt="Perfil de Edkallenn no X (Twitter)" height="50" width="50">
   </a>
-
   <a href="https://www.linkedin.com/in/edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Edkallenn's LinkedIn Profile" height="50" width="50">
+    <img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Perfil de Edkallenn no LinkedIn" height="50" width="50">
   </a>
-  
-  <a href="http://lattes.cnpq.br/3469088081618413">
-    <img src="https://static.wixstatic.com/media/fce13b_3ba4351b39b146cfa22045dbab2e50f1~mv2.png/v1/fill/w_420,h_420,al_c,lg_1,q_85/fce13b_3ba4351b39b146cfa22045dbab2e50f1~mv2.png" alt="Edkallenn's Lattes Profile" height="50" width="50">
+  <a href="https://lattes.cnpq.br/3469088081618413">
+    <img src="https://static.wixstatic.com/media/fce13b_3ba4351b39b146cfa22045dbab2e50f1~mv2.png/v1/fill/w_420,h_420,al_c,lg_1,q_85/fce13b_3ba4351b39b146cfa22045dbab2e50f1~mv2.png" alt="Currículo Lattes de Edkallenn" height="50" width="50">
   </a>
-
   <a href="https://www.researchgate.net/profile/Edkallenn-Lima">
-  <img src="https://professored.wordpress.com/wp-content/uploads/2024/09/researchgate_logo.01_green.white_.png" height="50" width="80">
-</a>  
-  
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/ResearchGate_icon_SVG.svg" alt="Perfil de Edkallenn Lima no ResearchGate" height="50" width="50">
+  </a>
   <a href="https://pt.stackoverflow.com/users/71284/ed1rac">
-    <img src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg" alt="Edkallenn's Stack Overflow Profile" height="50" width="50">
+    <img src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg" alt="Perfil de Edkallenn no Stack Overflow em Português" height="50" width="50">
   </a>
-
   <a href="https://medium.com/@edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/medium/medium-tile.svg" alt="Edkallenn's Medium Profile" height="50" width="50">
+    <img src="https://www.vectorlogo.zone/logos/medium/medium-tile.svg" alt="Blog de Edkallenn no Medium" height="50" width="50">
   </a>
-
-<a href="https://pt.quora.com/profile/Edkallenn-Lima">
-   <img src ="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Quora_icon.svg/1200px-Quora_icon.svg.png" alt="Edkallenn's Quora Profile" height="50" width="50"> 
-</a>
-    
+  <a href="https://pt.quora.com/profile/Edkallenn-Lima">
+    <img src="https://www.vectorlogo.zone/logos/quora/quora-icon.svg" alt="Perfil de Edkallenn Lima no Quora" height="50" width="50">
+  </a>
   <a href="https://www.youtube.com/@edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="Edkallenn's YouTube Channel" height="50" width="50">
+    <img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="Canal de Edkallenn no YouTube" height="50" width="50">
   </a>
-
   <a href="https://pt.slideshare.net/edkallenn/presentations">
-    <img src="https://public.slidesharecdn.com/images/next/svg/logo/slideshare-scribd-company.svg" alt="Edkallenn's SlideShare Profile" height="50" width="50">
-</a>
-  
-  <a href="http://www.facebook.com/edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/facebook/facebook-icon.svg" alt="Edkallenn's Facebook Profile" height="50" width="50">
+    <img src="https://public.slidesharecdn.com/images/next/svg/logo/slideshare-scribd-company.svg" alt="Apresentações de Edkallenn no SlideShare" height="50" width="50">
   </a>
-
-  <a href="http://instagram.com/edkallenn">
-    <img src="https://professored.wordpress.com/wp-content/uploads/2024/09/instagram.png" alt="Edkallenn's Instagram Profile" height="50" width="50">
+  <a href="https://www.facebook.com/edkallenn">
+    <img src="https://www.vectorlogo.zone/logos/facebook/facebook-icon.svg" alt="Perfil de Edkallenn no Facebook" height="50" width="50">
   </a>
-  
-  <a href="https://github.com/edkallenn">
-    <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="Edkallenn's GitHub Profile" height="50" width="50">
-  </a>  
-  </p>
-
----
-<h2 align="center">Minha stack de desenvolvimento 👨‍💻</h2>
-
-<p align="center">Ferramentas que uso diariamente, ou que usei ou trabalhei (muito ou pouco) no passado</p>
-<p align="center">
-  <a href="https://stackshare.io/ed1rac/my-stack">
-    <img src="http://img.shields.io/badge/tech-stack-0690fa.svg?style=flat" alt="Edkallenn :: StackShare" />
+  <a href="https://www.instagram.com/edkallenn">
+    <img src="https://professored.wordpress.com/wp-content/uploads/2024/09/instagram.png" alt="Perfil de Edkallenn no Instagram" height="50" width="50">
+  </a>
+  <a href="https://github.com/ed1rac">
+    <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="Perfil pessoal de Edkallenn no GitHub (ed1rac)" height="50" width="50">
   </a>
 </p>
 
-### Linguagens e ferramentas...
+---
+<h2 align="center">Minha stack de desenvolvimento</h2>
+
+<p align="center">Ferramentas que utilizo no dia a dia e tecnologias com as quais atuei ao longo da carreira.</p>
+<p align="center">
+  <a href="https://stackshare.io/ed1rac/my-stack">
+    <img src="https://img.shields.io/badge/tech-stack-0690fa.svg?style=flat" alt="Edkallenn :: StackShare" />
+  </a>
+</p>
+
+### Linguagens e ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-2E76BC?style=for-the-badge&logo=microsoft&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-007ACC?style=for-the-badge&logo=object-oriented-programming&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-2E76BC?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-007ACC?style=for-the-badge)
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
@@ -373,18 +346,18 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Unix](https://img.shields.io/badge/Unix-000000?style=for-the-badge&logo=unix&logoColor=white)
+![Unix](https://img.shields.io/badge/Unix-000000?style=for-the-badge)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge)
 ![Delphi](https://img.shields.io/badge/Delphi-EE1F35?style=for-the-badge&logo=delphi&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![p5js](https://img.shields.io/badge/p5.js-ED225D?style=for-the-badge&logo=p5.js&logoColor=FFFFFF)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=keras&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge)
 ![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-3C3C3D?style=for-the-badge&logo=cybersecurity&logoColor=white)
-![Algoritmos](https://img.shields.io/badge/Algoritmos-FF6F00?style=for-the-badge&logo=algorithms&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-3C3C3D?style=for-the-badge)
+![Algoritmos](https://img.shields.io/badge/Algoritmos-FF6F00?style=for-the-badge)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
@@ -399,11 +372,11 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neural Networks](https://img.shields.io/badge/Neural%20Networks-FF6F00?style=for-the-badge&logo=keras&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23111111.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-4285F4?style=for-the-badge&logo=rstudio&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-4285F4?style=for-the-badge)
 ![Spyder](https://img.shields.io/badge/Spyder-838485?style=for-the-badge&logo=spyder%20ide&logoColor=maroon)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge)
 ![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white)
 ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
@@ -412,12 +385,12 @@
 ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%2311557C.svg?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
+![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![LibreOffice](https://img.shields.io/badge/LibreOffice-%2318A303?style=for-the-badge&logo=LibreOffice&logoColor=white)
 ![Cent OS](https://img.shields.io/badge/cent%20os-002260?style=for-the-badge&logo=centos&logoColor=F0F0F0)
@@ -436,41 +409,45 @@
 ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
 ![Goodreads](https://img.shields.io/badge/Goodreads-F3F1EA?style=for-the-badge&logo=goodreads&logoColor=372213)
-![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Selenium](https://img.shields.io/badge/-selenium-%2343B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![COBIT](https://img.shields.io/badge/COBIT-1D4ED8?style=for-the-badge&logo=cobit&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-![DOS](https://img.shields.io/badge/DOS-9146FF?style=for-the-badge&logo=ms-dos&logoColor=white)
+![COBIT](https://img.shields.io/badge/COBIT-1D4ED8?style=for-the-badge)
+![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge)
+![DOS](https://img.shields.io/badge/DOS-9146FF?style=for-the-badge)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godotengine&logoColor=478CBF)
 ![BSD](https://img.shields.io/badge/BSD-AB2B28?style=for-the-badge&logo=freebsd&logoColor=white)
 ![MacOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Forensics](https://img.shields.io/badge/Forensics-24292E?style=for-the-badge&logo=forensics&logoColor=white)
+![Forensics](https://img.shields.io/badge/Forensics-24292E?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Replit](https://img.shields.io/badge/Replit-DD1200?style=for-the-badge&logo=Replit&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
 ![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-![Regex](https://img.shields.io/badge/Regex-000000?style=for-the-badge&logo=regex&logoColor=white)
+![Regex](https://img.shields.io/badge/Regex-000000?style=for-the-badge)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-<!-- 
- <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/html.svg" alt="Twitter" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/csharp.svg"alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/js.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/python.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/frameworks/react.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/chrome.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/cloud.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/datascience.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/aws.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/npm.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/gcp.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/tools/bash.svg" alt="Twitter" style="vertical-align:top; margin:4px"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/tools/visualstudio_code.svg" alt="Twitter" style="vertical-align:top; margin:4px">
--->
-</p>
-
-<h2 align="center">Minhas liguagens mais usadas no último ano 👅</h2>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ed1rac&langs_count=10&theme=tokyonight&layout=compact" alt="Ed1rac :: Top Langs" /></p>
+<h2 align="center">Minhas linguagens mais usadas</h2>
 
 <p align="center">
-<img align="middle" src="https://media.giphy.com/media/26AHqZycSplGWWPAI/giphy.gif" width="240" height="240" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ed1rac&langs_count=10&theme=tokyonight&layout=compact&hide=html" alt="Ed1rac :: Top Langs" />
 </p>
+<p align="center">Veja os repositórios e estatísticas completas diretamente no meu <a href="https://github.com/ed1rac?tab=repositories">GitHub pessoal (@ed1rac)</a>.</p>
 
-<h3 align="center"><code>"We're made of star stuff. We are a way for the cosmos to know itself"</code><br>- <i>Carl Sagan</i></h2>
+<h3 align="center"><code>"We're made of star stuff. We are a way for the cosmos to know itself"</code><br>- <i>Carl Sagan</i></h3>
 
 <br>
 
-⭐️ From [@Edkallenn](https://github.com/ed1rac)
+⭐️ From [@Edkallenn](https://github.com/ed1rac) · Organização: [@edkallenn](https://github.com/edkallenn)
 
 ---

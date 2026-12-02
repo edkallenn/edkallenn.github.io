@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Cartão editorial de Edkallenn Silva de Lima">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="16" fill="#142034" stroke="#2c3e5e" stroke-width="2"/>
+  <rect x="112" y="128" width="76" height="6" rx="3" fill="#5eb5f2"/>
+  <text x="112" y="180" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#5eb5f2" letter-spacing="2">EDKALLENN.GITHUB.IO</text>
+  <text x="112" y="274" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" fill="#f1f5f9">Edkallenn Silva de Lima</text>
+  <text x="112" y="344" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="28" fill="#cbd5e1">Agente de Polícia Federal · Chefe de NTI · Professor Universitário</text>
+  <text x="112" y="392" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="26" fill="#94a3b8">Mestre em Ciência da Computação (UFAC) · Autor de Livros Técnicos</text>
+  <g transform="translate(112, 462)">
+    <rect x="0" y="0" width="215" height="44" rx="8" fill="#1e314d" stroke="#334c70" stroke-width="1"/>
+    <text x="107" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#e2e8f0">Cibersegurança &amp; TI</text>
+    <rect x="235" y="0" width="235" height="44" rx="8" fill="#1e314d" stroke="#334c70" stroke-width="1"/>
+    <text x="352" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#e2e8f0">Ciência de Dados &amp; IA</text>
+    <rect x="490" y="0" width="225" height="44" rx="8" fill="#1e314d" stroke="#334c70" stroke-width="1"/>
+    <text x="602" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#e2e8f0">Docência &amp; Publicações</text>
+  </g>
+</svg>

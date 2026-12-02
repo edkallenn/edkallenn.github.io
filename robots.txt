@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edkallenn.github.io/sitemap.xml
