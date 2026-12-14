@@ -230,6 +230,8 @@ ul, ol {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
+  white-space: nowrap;
+  flex-shrink: 0;
   text-decoration: none;
   color: var(--text);
   font-weight: 700;
@@ -254,6 +256,7 @@ ul, ol {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex-shrink: 0;
 }
 
 .primary-nav {
@@ -283,12 +286,13 @@ ul, ol {
 
 .nav-link {
   display: block;
-  padding: 0.5rem 0.75rem;
+  padding: 0.5rem 0.65rem;
   border-radius: var(--radius-sm);
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .nav-link:hover,
@@ -331,7 +335,7 @@ ul, ol {
   display: none;
 }
 
-@media (min-width: 60rem) {
+@media (min-width: 64rem) {
   .menu-toggle {
     display: none;
   }
@@ -349,7 +353,7 @@ ul, ol {
   .nav-list {
     flex-direction: row;
     align-items: center;
-    gap: 0.25rem;
+    gap: 0.15rem;
   }
 
   .theme-label {
@@ -804,6 +808,42 @@ ul, ol {
 .stats-card img {
   max-width: 100%;
   height: auto;
+}
+
+/* Academic Supervisions (Orientações) */
+.year-group {
+  margin-top: 2.5rem;
+}
+
+.year-group:first-of-type {
+  margin-top: 0;
+}
+
+.year-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.year-header .subsection-title {
+  margin: 0;
+}
+
+.year-count {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--teal);
+}
+
+.orientacao-banca {
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 /* Collapsible Course Archive */

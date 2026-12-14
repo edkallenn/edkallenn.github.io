@@ -11,6 +11,7 @@
 - [Prêmios recebidos e menções profissionais](#prêmios-recebidos-e-menções-profissionais)
 - [Apresentações de Trabalhos, Conferências ou Palestras](#apresentações-de-trabalhos-conferências-ou-palestras)
 - [Produção Bibliográfica](#produção-bibliográfica)
+- [Orientações Acadêmicas](#orientações-acadêmicas)
 - [Links Importantes](#links-importantes)
 - [Grau de Instrução](#grau-de-instrução)
 - [Licenças e Certificados](#licenças-e-certificados)
@@ -68,6 +69,34 @@
 1. **LIMA, E. S.** *Aplicação de Mineração de Dados e Aprendizagem de Máquina na Detecção de Conflitos Diretos entre Políticas de Controle de Acesso.* Janeiro de 2021. (Dissertação de Mestrado). [Link para o texto completo](https://www.researchgate.net/publication/383823025_Aplicacao_de_Mineracao_de_dados_e_Aprendizagem_de_Maquina_na_deteccao_de_conflitos_diretos_entre_politicas_de_controle_de_acesso_Application_of_Data_Mining_and_Machine_Learning_in_the_detection_of_dir).
 2. **SILVA, M.; OLIVEIRA, A.; VIEIRA, V.; LIMA, E. S.** *Problemas Matemáticos de Xadrez: Caracterizando o Problema de Dominação.* 2017. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/301282933_Problemas_Matematicos_de_Xadrez_Caracterizando_o_Problema_de_Dominacao).
 3. **LIMA, E. S.** *Os Desenvolvedores Realmente Usam Testes no Desenvolvimento Ágil?* Maio de 2018. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/383823073_Os_desenvolvedores_realmente_usam_testes_no_desenvolvimento_agil_Do_developers_really_use_testing_in_agile_distributed_development_A_survey).
+
+## Orientações Acadêmicas
+
+Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência da Computação** do **Unipê — Centro Universitário de João Pessoa**, organizados por ano de orientação. Em trabalhos científicos, o orientador (**Edkallenn Silva de Lima**) integra a autoria como coautor ao lado dos orientandos.
+
+### 2026
+1. **Aplicação de modelos de machine learning para melhoria da organização de dados clínicos em consultas.** *Autores (coautoria):* Igor Santos de Albuquerque; João Victor de Almeida Pinto; Lucas Nascimento de Figueiredo; **Edkallenn Silva de Lima** (Orientador). *Banca:* Ma. Kaline Maria Souza Vieira; Me. Renato Ricardo de Abreu. (TCC — Ciência da Computação, Unipê).
+2. **Estimativa e análise da pegada ambiental de modelos de IA a partir de dados empíricos de execução.** *Autores (coautoria):* Duan de Oliveira Barbosa; Gabriel de Andrade Enedino Clemente; João Pedro Urbano Silveira Bastos; **Edkallenn Silva de Lima** (Orientador). *Banca:* Ma. Kaline Maria Souza Vieira; Me. Ricardo Dantas Silva. (TCC — Ciência da Computação, Unipê).
+3. **Recuperação de Produtos em Sistemas RAG: Uma Comparação entre Busca Lexical, Semântica e Híbrida.** *Autores (coautoria):* João Victor Pessoa Brandão; Matheus Henrique Calixto Lino; Victor Hugo Barbosa Vasconcelos; **Edkallenn Silva de Lima** (Orientador). *Banca:* Me. Pablo Bemher Silva Lima; Ma. Kaline Maria Souza Vieira. (TCC — Ciência da Computação, Unipê).
+4. **Modelos de linguagem de grande escala no ensino e desenvolvimento de software: um survey sobre uso, aprendizagem, produtividade e autonomia entre estudantes de computação.** *Autores (coautoria):* Adijair Pinto Viana Gonçalves de Araujo; Ramon Sávio Fontes Rocha; João Pedro Coutinho Nóbrega; **Edkallenn Silva de Lima** (Orientador). *Banca:* Me. Álvaro George Rosas de Albuquerque Júnior; Esp. Washington Barbosa da Silva. (TCC — Ciência da Computação, Unipê).
+5. **Detecção Automática de Contradições Internas e Quebras de Coerência em Decisões Judiciais com Processamento de Linguagem Natural e Mineração de Argumentos.** *Autores (coautoria):* Anna Carolina Campos de Veloso; Pedro Ernesto de Almeida Kaelin Vogado; Rafael Andrade Mendes; **Edkallenn Silva de Lima** (Orientador). *Banca:* Esp. Israel da Costa Cunha; Esp. Jeofton Costa Melo. (TCC — Ciência da Computação, Unipê).
+6. **Modelo Multifatorial de Estimativa de Risco de Lesões em Atletas Amadores Usando Métricas de Carga de Treino e Visão Computacional.** *Autores (coautoria):* Andre Vasconcelos de Oliveira Lima; Davi Meira Villar Montenegro Fernandes; **Edkallenn Silva de Lima** (Orientador). *Banca:* Esp. Ruan Vitor Sales da Silva; Me. Ricardo Roberto de Lima. (TCC — Ciência da Computação, Unipê).
+7. **Aplicação de Inteligência Artificial com Análise de Complexidade em Problemas de Otimização.** *Autores (coautoria):* Lucas André Guerra do Egito; Davi Souza de Queiroz; Pedro Aryel de Lima Alves; **Edkallenn Silva de Lima** (Orientador). *Banca:* Me. Elvis Silva de Souza; Ma. Joanacelle Caldas de Melo. (TCC — Ciência da Computação, Unipê).
+8. **Aplicação de algoritmos genéticos no dimensionamento de sistemas fotovoltaicos residências no nordeste brasileiro.** *Autores (coautoria):* Allan Henrique Rodrigues de Meireles; Arthur Aurélio de Lima; Rodrigo Lucas Lourenço Marques; **Edkallenn Silva de Lima** (Orientador). *Banca:* Me. Elvis Silva de Souza; Esp. Washington Barbosa da Silva. (TCC — Ciência da Computação, Unipê).
+9. **Um Protocolo de Avaliação para Modelos de Decisão Tipada: Corte Temporal, Régua de Mercado e Calibração.** *Autores (coautoria):* Clóvis Alves de Oliveira Neto; Felipe Antônio Luna Medeiros; José de Arimatéa Ferreira dos Santos Filho; Yuri Brito Pereira da Silva; **Edkallenn Silva de Lima** (Orientador). *Banca:* Me. Pablo Bemher Silva Lima; Ma. Karine Heloise Felix de Sousa. (TCC — Ciência da Computação, Unipê).
+10. **Sistema de recomendação de PDI baseada em similaridade de competências.** *Autores (coautoria):* José Mateus dos Santos; Luiz Henrique da Silva Ramos; Pedro Henrique Benicio de Oliveira; **Edkallenn Silva de Lima** (Orientador). *Banca:* Esp. Jeofton Costa Melo; Me. Pablo Bemher Silva Lima. (TCC — Ciência da Computação, Unipê).
+
+### 2025
+1. **Aplicação de Machine Learning para Previsão de Vendas: Um Estudo com o Modelo Prophet.** *Autores (coautoria):* Júlio Pedro Santos Monteiro; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+2. **Comparação de arquiteturas de redes neurais para classificação de tumores em imagens de mamografia.** *Autores (coautoria):* Mariana Barros Nóbrega; Arthur Melo Lucena; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+3. **GameCheck: Verificador de Requisitos de Jogos para o seu Computador.** *Autores (coautoria):* Fábio Felipe; Gustavo Rodrigues; Vitor Emmanuel; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+4. **Solução e Estudo sobre Phishing em Emails e Plataformas de Mensagem Populares.** *Autores (coautoria):* José Liedson; José Matheus; Mário Sousa; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+5. **Implementação de Inteligência Artificial em Sistemas de Recomendação: Aplicação de Filtragem Colaborativa para Entreterimento Digital.** *Autores (coautoria):* Thiago Vasconcelos; Lucas Rodrigues; Nathyane Amancio; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+
+### 2024
+1. **Análise Exploratória acerca dos Gastos Públicos Decorrentes da Pandemia de COVID-19 na Paraíba.** *Autores (coautoria):* Rebeca Maria Fialho Camilo; Sidney Roberto da Silva; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+2. **First Things First — Um Sistema de Priorização de Tarefas Inteligente.** *Autores (coautoria):* Giovanna Farias de Medeiros; Jonathan Arlley Fernandes; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
+3. **Transformação Digital na Segurança Pública: Um Estudo das Iniciativas de Tecnologia da Informação no Estado da Paraíba.** *Autores (coautoria):* Laryssa Caroca; Vinícius Augusto; **Edkallenn Silva de Lima** (Orientador). (TCC — Ciência da Computação, Unipê — Concluído).
 
 ## Links Importantes
 
