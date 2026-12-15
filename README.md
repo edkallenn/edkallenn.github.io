@@ -200,6 +200,7 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 ## Cursos, estágios e Seminários
 
 * XLVIII Curso de Formação Profissional de Agente de Polícia Federal (regional). (Carga horária: 830h). Academia Nacional de Polícia (ANP), Polícia Federal, 2007.
+* Curso de Ferramentas Colaborativas: Recursos Avançados com IA (Automação de Processos e Colaboração Inteligente no Microsoft 365 — Copilot, Power Automate, SharePoint, Lists, Forms, Teams, Planner e governança/segurança em IA). Academia Nacional de Polícia (ANP), Polícia Federal, 30 de novembro a 04 de dezembro de 2026. 20h.
 * Curso de Combate ao Abuso Sexual Infantojuvenil pela Internet e Crimes Conexos. Academia Nacional de Polícia, Polícia Federal, 24 de maio a 20 de junho de 2022. 30h.
 * Formação "Java e Spring Boot". 34h. Alura Cursos Online de Tecnologia.
 * Formação "Integre aplicações Java com Banco de Dados". 30h. Alura Cursos Online de Tecnologia.
