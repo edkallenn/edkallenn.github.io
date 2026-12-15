@@ -119,4 +119,23 @@
       observer.observe(section);
     });
   }
+
+  /* Filter academic supervisions (Orientações) by year */
+  var filterButtons = document.querySelectorAll('#orientacoes .filter-btn[data-filter]');
+  var yearGroups = document.querySelectorAll('#orientacoes .year-group[data-year]');
+  if (filterButtons.length && yearGroups.length) {
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var selected = btn.getAttribute('data-filter');
+        filterButtons.forEach(function (other) {
+          other.setAttribute('aria-pressed', other === btn ? 'true' : 'false');
+        });
+        yearGroups.forEach(function (group) {
+          var year = group.getAttribute('data-year');
+          var show = selected === 'all' || year === selected;
+          group.classList.toggle('is-hidden', !show);
+        });
+      });
+    });
+  }
 })();

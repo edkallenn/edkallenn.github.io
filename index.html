@@ -17,14 +17,17 @@
   <meta property="og:description" content="Agente de Polícia Federal (NTI — atuação gerencial, arquitetural, engenharia e suporte N3 · Substituto de Comunicação Social), Professor Universitário, Mestre em Ciência da Computação e Autor de livros em Tecnologia, Python, R e Ciência de Dados.">
   <meta property="og:url" content="https://edkallenn.github.io/">
   <meta property="og:site_name" content="Edkallenn Silva de Lima">
-  <meta property="og:image" content="https://edkallenn.github.io/assets/img/og-card.svg">
+  <meta property="og:image" content="https://edkallenn.github.io/assets/img/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Cartão editorial de Edkallenn Silva de Lima">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Edkallenn Silva de Lima — Polícia Federal, Ciência da Computação e Docência">
   <meta name="twitter:description" content="Agente de Polícia Federal (NTI — Arquitetura, Engenharia/N3 e Substituto de CS), Professor Universitário, Mestre em Ciência da Computação e Autor.">
-  <meta name="twitter:image" content="https://edkallenn.github.io/assets/img/og-card.svg">
+  <meta name="twitter:image" content="https://edkallenn.github.io/assets/img/og-card.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,53 +39,136 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Edkallenn Silva de Lima",
-    "url": "https://edkallenn.github.io/",
-    "image": "https://live.staticflickr.com/1905/44893317802_ed542612f9.jpg",
-    "jobTitle": "Agente de Polícia Federal (NTI — Gestão, Arquitetura, Engenharia e Suporte N3 · Chefe Substituto de CS) e Professor Universitário",
-    "worksFor": [
+    "@graph": [
       {
-        "@type": "GovernmentOrganization",
-        "name": "Superintendência Regional da Polícia Federal na Paraíba"
+        "@type": "Person",
+        "@id": "https://edkallenn.github.io/#person",
+        "name": "Edkallenn Silva de Lima",
+        "url": "https://edkallenn.github.io/",
+        "image": "https://edkallenn.github.io/assets/img/profile.jpg",
+        "jobTitle": "Agente de Polícia Federal (NTI — Gestão, Arquitetura, Engenharia e Suporte N3 · Chefe Substituto de CS) e Professor Universitário",
+        "worksFor": [
+          {
+            "@type": "GovernmentOrganization",
+            "name": "Superintendência Regional da Polícia Federal na Paraíba"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Unipê - Centro Universitário de João Pessoa"
+          }
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidade Federal do Acre (UFAC)"
+        },
+        "knowsAbout": [
+          "Ciência da Computação",
+          "Inteligência Artificial",
+          "LLMs e Inteligência Artificial Generativa",
+          "Cibersegurança",
+          "Computação Forense",
+          "Perícia Forense Computacional",
+          "Modelagem Matemática para Computação",
+          "Arquitetura e Engenharia de Infraestrutura",
+          "Arquitetura Hexagonal e Clean Architecture",
+          "Orquestração de Containers e Máquinas Virtuais",
+          "Active Directory e Serviços Corporativos",
+          "Comunicação Social Institucional",
+          "Ciência de Dados",
+          "Algoritmos em Grafos",
+          "Computação Quântica",
+          "Programação Orientada a Objetos",
+          "Estruturas de Dados",
+          "Expressões Regulares",
+          "Legislação Especial",
+          "Python, R e Prolog"
+        ],
+        "sameAs": [
+          "https://lattes.cnpq.br/3469088081618413",
+          "https://www.linkedin.com/in/edkallenn/",
+          "https://github.com/ed1rac",
+          "https://github.com/edkallenn",
+          "https://www.researchgate.net/profile/Edkallenn-Lima",
+          "https://pt.stackoverflow.com/users/71284/ed1rac",
+          "https://www.youtube.com/@edkallenn",
+          "https://pt.slideshare.net/edkallenn/presentations",
+          "https://x.com/edkallenn",
+          "https://edkallenn.medium.com/",
+          "https://professored.wordpress.com/",
+          "https://professored.tumblr.com/",
+          "https://eulinoslivros.tumblr.com/",
+          "https://musicadegames.wordpress.com/",
+          "https://www.goodreads.com/user/show/63752865-edkallenn-lima",
+          "https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1",
+          "https://pt.quora.com/profile/Edkallenn-Lima",
+          "https://www.instagram.com/edkallenn",
+          "https://www.facebook.com/edkallenn",
+          "https://stackshare.io/ed1rac/my-stack"
+        ]
       },
       {
-        "@type": "CollegeOrUniversity",
-        "name": "Unipê - Centro Universitário de João Pessoa"
+        "@type": "Book",
+        "name": "Cartilha de Python, R e Prolog para Inteligência Artificial",
+        "isbn": "979-8340949936",
+        "datePublished": "2024-10-01",
+        "numberOfPages": 116,
+        "inLanguage": "pt-BR",
+        "url": "https://www.amazon.com.br/CARTILHA-PYTHON-Intelig%C3%AAncia-Artificial-Portuguese/dp/B0DJD9XJPT/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Amazon Serviços de Varejo do Brasil LTDA"
+        },
+        "author": {
+          "@id": "https://edkallenn.github.io/#person"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "Análises e Inovações Sociais e Humanas",
+        "isbn": "978-6586183740",
+        "datePublished": "2024",
+        "numberOfPages": 483,
+        "inLanguage": "pt-BR",
+        "url": "https://editoranorat.com.br/analises-e-inovacoes-sociais-e-humanas/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Editora Norat"
+        },
+        "author": {
+          "@id": "https://edkallenn.github.io/#person"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "Introdução a R para Estatística e Data Science",
+        "datePublished": "2023",
+        "numberOfPages": 157,
+        "inLanguage": "pt-BR",
+        "url": "https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Estat%C3%ADstica-Science-Aprenda-Sozinho-ebook/dp/B0CLZ2NWHV/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Amazon Serviços de Varejo do Brasil LTDA"
+        },
+        "author": {
+          "@id": "https://edkallenn.github.io/#person"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "Expressões Regulares: Conceitos, Usos e Aplicações na Web",
+        "isbn": "9798635708750",
+        "datePublished": "2020",
+        "numberOfPages": 70,
+        "inLanguage": "pt-BR",
+        "url": "https://www.amazon.com.br/Express%C3%B5es-Regulares-Conceitos-Aplica%C3%B5es-Aprenda-ebook/dp/B086XMJ4B9",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Amazon Serviços de Varejo do Brasil LTDA"
+        },
+        "author": {
+          "@id": "https://edkallenn.github.io/#person"
+        }
       }
-    ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Universidade Federal do Acre (UFAC)"
-    },
-    "knowsAbout": [
-      "Ciência da Computação",
-      "Inteligência Artificial",
-      "Cibersegurança",
-      "Computação Forense",
-      "Perícia Forense Computacional",
-      "Modelagem Matemática para Computação",
-      "Arquitetura e Engenharia de Infraestrutura",
-      "Orquestração de Containers e Máquinas Virtuais",
-      "Active Directory e Serviços Corporativos",
-      "Comunicação Social Institucional",
-      "Ciência de Dados",
-      "Programação Orientada a Objetos",
-      "Estruturas de Dados",
-      "Expressões Regulares",
-      "Legislação Especial",
-      "Python, R e Prolog"
-    ],
-    "sameAs": [
-      "https://lattes.cnpq.br/3469088081618413",
-      "https://www.linkedin.com/in/edkallenn/",
-      "https://github.com/ed1rac",
-      "https://github.com/edkallenn",
-      "https://www.researchgate.net/profile/Edkallenn-Lima",
-      "https://pt.stackoverflow.com/users/71284/ed1rac",
-      "https://www.youtube.com/@edkallenn",
-      "https://pt.slideshare.net/edkallenn/presentations",
-      "https://x.com/edkallenn"
     ]
   }
   </script>
@@ -136,7 +222,7 @@
           <h1 id="hero-heading" class="hero-title">Edkallenn Silva de Lima</h1>
           <p class="hero-subtitle">Agente de Polícia Federal · Gestão, Arquitetura &amp; Engenharia de TI (NTI) · Substituto de CS · Professor Universitário · Mestre em Ciência da Computação · Autor</p>
           <p class="hero-bio">
-            Sou policial federal e professor universitário há mais de duas décadas (no ensino superior desde 2007), mestre em Ciência da Computação pela UFAC e apaixonado pelo conhecimento. Pai e marido devotado. Atuo em gestão, arquitetura e engenharia de infraestrutura de TI (suporte N3, orquestração de containers e máquinas virtuais, recomposição de Active Directory, File Server e backup), desenvolvimento full stack, comunicação social institucional (atendimento a jornalistas, eventos e edição principal do <a href="https://www.instagram.com/pfparaiba/" target="_blank" rel="noopener noreferrer">@pfparaiba</a>), investigação de crimes cibernéticos, ciência de dados, inteligência artificial e formação de novos profissionais de computação.
+            Sou policial federal e professor universitário há mais de duas décadas (no ensino superior desde 2007), mestre em Ciência da Computação pela UFAC e apaixonado pelo conhecimento. Pai e marido devotado. Na computação desde 1989 — do MS-DOS e Assembly Z80 a LLMs e arquiteturas cloud-native —, atuo em gestão, arquitetura e engenharia de infraestrutura de TI (suporte N3, orquestração de containers e máquinas virtuais, recomposição de Active Directory, File Server e backup), desenvolvimento full stack (Arquitetura Hexagonal, Clean Architecture e PWA), comunicação social institucional (atendimento a jornalistas, eventos e edição principal do <a href="https://www.instagram.com/pfparaiba/" target="_blank" rel="noopener noreferrer">@pfparaiba</a>), investigação de crimes cibernéticos, ciência de dados, inteligência artificial, algoritmos em grafos, computação quântica e formação de novos profissionais na era da IA.
           </p>
 
           <div class="hero-actions">
@@ -148,16 +234,20 @@
 
           <ul class="hero-metrics" aria-label="Indicadores principais de carreira">
             <li>
+              <span class="metric-value">35+ anos</span>
+              <span class="metric-label">Computação (desde 1989)</span>
+            </li>
+            <li>
               <span class="metric-value">20+ anos</span>
-              <span class="metric-label">Docência e ensino superior</span>
+              <span class="metric-label">Docência (superior desde 2007)</span>
             </li>
             <li>
               <span class="metric-value">Desde 2007</span>
               <span class="metric-label">Polícia Federal (PB e AC)</span>
             </li>
             <li>
-              <span class="metric-value">4 obras</span>
-              <span class="metric-label">Livros e capítulos publicados</span>
+              <span class="metric-value">4 obras · 18 TCCs</span>
+              <span class="metric-label">Publicações e orientações</span>
             </li>
           </ul>
         </div>
@@ -165,7 +255,7 @@
         <aside class="portrait-card" aria-label="Retrato e perfis verificados">
           <div class="portrait-frame">
             <img
-              src="https://live.staticflickr.com/1905/44893317802_ed542612f9.jpg"
+              src="assets/img/profile.jpg"
               alt="Retrato de Edkallenn Silva de Lima"
               width="478"
               height="478"
@@ -181,6 +271,7 @@
               <a class="chip-link" href="https://www.linkedin.com/in/edkallenn/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a class="chip-link" href="https://www.researchgate.net/profile/Edkallenn-Lima" target="_blank" rel="noopener noreferrer">ResearchGate</a>
               <a class="chip-link" href="https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1" target="_blank" rel="noopener noreferrer">Podcast Spotify</a>
+              <a class="chip-link" href="https://www.goodreads.com/user/show/63752865-edkallenn-lima" target="_blank" rel="noopener noreferrer">Goodreads (433+ livros)</a>
             </div>
           </div>
         </aside>
@@ -193,7 +284,7 @@
         <div class="section-header">
           <span class="section-eyebrow">Trajetória Completa</span>
           <h2 id="atuacao-heading" class="section-title">Atuação Profissional, Formação, Prêmios &amp; Voluntariado</h2>
-          <p class="section-lead">Linha do tempo consolidada preservando toda a trajetória na Paraíba, no Acre, na docência, na gestão pública e no voluntariado desde 1992.</p>
+          <p class="section-lead">Linha do tempo consolidada preservando toda a trajetória na Paraíba, no Acre, na docência, na gestão pública e no voluntariado desde 1989.</p>
         </div>
 
         <ol class="timeline">
@@ -222,7 +313,7 @@
             <span class="timeline-period">2007 – 2022 · Rio Branco e Epitaciolândia, AC</span>
             <h3 class="timeline-role">Agente de Polícia Federal · Chefe de NTI (2011–2022) e Chefe de CS (2010–2022)</h3>
             <p class="timeline-org">Superintendência Regional da Polícia Federal no Acre (SR/PF/AC)</p>
-            <p class="timeline-desc">Liderança do NTI e da Comunicação Social da Polícia Federal no Acre, implantação e gerenciamento (remoto e console) de soluções corporativas em Windows Active Directory — incluindo consolidação do domínio local da PF/AC (2011–2013) —, investigação/repressão de crimes cibernéticos e operações policiais diversas. De 2007 a 2010, lotado em Epitaciolândia-AC com atuação em Repressão a Entorpecentes, Imigração, Segurança Privada, Serviços Institucionais (Armas, Eleições) e Análise Criminal.</p>
+            <p class="timeline-desc">Liderança do NTI e da Comunicação Social da Polícia Federal no Acre, implantação e gerenciamento (remoto e console) de soluções corporativas em Windows Active Directory — incluindo consolidação do domínio local da PF/AC (2011–2013) —, articulação institucional junto à Secom/AC, atuação histórica na imprensa/comunicação sindical junto ao Sinpofac, investigação/repressão de crimes cibernéticos e operações policiais diversas. De 2007 a 2010, lotado em Epitaciolândia-AC com atuação em Repressão a Entorpecentes, Imigração, Segurança Privada, Serviços Institucionais (Armas, Eleições) e Análise Criminal.</p>
           </li>
 
           <li class="timeline-item">
@@ -240,17 +331,17 @@
           </li>
 
           <li class="timeline-item">
-            <span class="timeline-period">1992 – 2007 · Rio Branco e Brasiléia, AC</span>
+            <span class="timeline-period">1989 – 2007 · Rio Branco e Brasiléia, AC</span>
             <h3 class="timeline-role">Analista de Sistemas (SEJUSP/CGTI), Policial Civil, Webmaster, Professor e Consultor</h3>
             <p class="timeline-org">Governo do Estado do Acre (SEJUSP/CGTI), Contil Informática, SOS Informática, Compuservice's e CONTAB</p>
-            <p class="timeline-desc">Aprovado em 4º lugar no concurso público de Analista de Sistemas do Estado do Acre (2006), atuando no CGTI/SEJUSP (2006–2007), após servir como Policial Civil no CGTI/SEJUSP (2003–2006) desenvolvendo mais de 20 soluções técnicas e administrativas e ministrando cursos de Informática Básica e Avançada na SEJUSP (2003–2007). Foi professor de Webdesign (HTML, Dreamweaver, Flash, Fireworks e Publicação na Web) na SOS Informática (1º sem. 2007); professor do Curso Técnico em Manutenção e Hardware da Contil Informática (Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informática Básica e Avançada, 2004–2007); professor na Compuservice's Informática (DOS, Windows, Word, Excel, PowerPoint, Access, Lógica da Programação, Pascal, C e Delphi, 1995–1996); webmaster/webdesigner de sites comerciais (desde 2004); professor particular de Matemática (fundamental, médio e superior), Língua Portuguesa, Redação e História (desde 1998); e funcionário/consultor de TI na CONTAB – Contabilidade Brasiléia – (68) 3546-3260 (Auxiliar Administrativo 1992–1993 e 1995–1998, Gerente de TI 1995–1998 e Consultor de TI).</p>
+            <p class="timeline-desc">Trajetória na computação iniciada em 1989 (do MS-DOS e Assembly Z80 à engenharia de sistemas e arquiteturas modernas). Aprovado em 4º lugar no concurso público de Analista de Sistemas do Estado do Acre (2006), atuando no CGTI/SEJUSP (2006–2007), após servir como Policial Civil no CGTI/SEJUSP (2003–2006) desenvolvendo mais de 20 soluções técnicas e administrativas e ministrando cursos de Informática Básica e Avançada na SEJUSP (2003–2007). Foi professor de Webdesign (HTML, Dreamweaver, Flash, Fireworks e Publicação na Web) na SOS Informática (1º sem. 2007); professor do Curso Técnico em Manutenção e Hardware da Contil Informática (Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informática Básica e Avançada, 2004–2007); professor na Compuservice's Informática (DOS, Windows, Word, Excel, PowerPoint, Access, Lógica da Programação, Pascal, C e Delphi, 1995–1996); webmaster/webdesigner de sites comerciais (desde 2004); professor particular de Matemática (fundamental, médio e superior), Língua Portuguesa, Redação e História (desde 1998); e funcionário/consultor de TI na CONTAB – Contabilidade Brasiléia – (68) 3546-3260 (Auxiliar Administrativo 1992–1993 e 1995–1998, Gerente de TI 1995–1998 e Consultor de TI).</p>
           </li>
 
           <li class="timeline-item">
             <span class="timeline-period">Sistemas &amp; Ambientes Multiplataforma</span>
-            <h3 class="timeline-role">Infraestrutura, Sistemas Operacionais e Aplicativos</h3>
+            <h3 class="timeline-role">Infraestrutura, Arquitetura de Software e Pesquisa Aplicada</h3>
             <p class="timeline-org">Experiência empresarial, governamental e acadêmica em tecnologias livres e proprietárias</p>
-            <p class="timeline-desc">Experiência avançada em DOS, Windows (3.x ao 10, NT, 2000 e Server), macOS (desde X Cheetah), Solaris (Unix-like/POSIX), UNIX/BSD e Linux (Kali, Debian, BackTrack, Arch, Mint, Ubuntu, CentOS, Kurumin, Red Hat, Slackware e variantes), além de soluções com Word, Excel, Access, Dreamweaver, Fireworks, Photoshop e CorelDraw.</p>
+            <p class="timeline-desc">Experiência avançada em DOS, Windows (3.x ao 10, NT, 2000 e Server), macOS (desde X Cheetah), Solaris (Unix-like/POSIX), UNIX/BSD e Linux (Kali, Debian, BackTrack, Arch, Mint, Ubuntu, CentOS, Kurumin, Red Hat, Slackware e variantes), além de soluções com Word, Excel, Access, Dreamweaver, Fireworks, Photoshop e CorelDraw. Atuação contemporânea em Arquitetura Hexagonal, Clean Architecture, aplicações Offline-First (PWA), integração de LLMs, algoritmos em grafos, computação quântica e metodologias de ensino de programação na era da IA.</p>
           </li>
         </ol>
 
@@ -361,7 +452,7 @@
 
           <article class="card">
             <div>
-              <span class="card-meta">Livro Digital · 2023 · 157 páginas</span>
+              <span class="card-meta">Série Aprenda Sozinho · Livro Digital · 2023 · 157 páginas</span>
               <h3 class="card-title">Introdução a R para Estatística e Data Science</h3>
               <p class="card-text">1. ed. Amazon Serviços de Varejo do Brasil LTDA. Guia prático e didático para estudantes e profissionais iniciarem na análise estatística e ciência de dados utilizando a linguagem R.</p>
             </div>
@@ -373,7 +464,7 @@
 
           <article class="card">
             <div>
-              <span class="card-meta">Livro · 2020 · 70 páginas</span>
+              <span class="card-meta">Série Aprenda Sozinho · Livro · 2020 · 70 páginas</span>
               <h3 class="card-title">Expressões Regulares: Conceitos, Usos e Aplicações na Web</h3>
               <p class="card-text">1. ed. Amazon Serviços de Varejo do Brasil LTDA. Fundamentos teóricos e exemplos aplicados de expressões regulares para validação, extração e processamento textual no desenvolvimento web.</p>
             </div>
@@ -429,8 +520,76 @@
               <p class="card-text">Dicas semanais de literatura, livros e cultura na CBN Amazônia 98.1 e em formato podcast. <span class="status-note">Também originalmente publicado no Apple Podcasts (link indisponível — HTTP 404) e Google Podcasts (serviço descontinuado pelo Google).</span></p>
             </div>
             <div class="card-footer">
-              <a href="https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
-              <a href="https://cbnamazonia.com/rio-branco/universo-literario-1-3" target="_blank" rel="noopener noreferrer">Coluna CBN Amazônia</a>
+              <div class="project-links">
+                <a href="https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
+                <a href="https://cbnamazonia.com/rio-branco/universo-literario-1-3" target="_blank" rel="noopener noreferrer">Coluna CBN (1-3)</a>
+                <a href="https://cbnamazonia.com/rio-branco/universo-literario-1-10" target="_blank" rel="noopener noreferrer">Machado de Assis</a>
+                <a href="https://cbnamazonia.com/noticias/rio-branco/conheca-o-pai-da-fabula-moderna" target="_blank" rel="noopener noreferrer">Pai da fábula moderna</a>
+                <a href="https://www.goodreads.com/user/show/63752865-edkallenn-lima" target="_blank" rel="noopener noreferrer">Goodreads · 433+ livros</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Blogs, Ensaios &amp; Cartilhas Abertas</h3>
+        <div class="grid-2">
+          <article class="card">
+            <div>
+              <span class="card-meta">Blog Técnico · WordPress</span>
+              <h3 class="card-title">Computador de Papel: O Conteúdo da Forma</h3>
+              <p class="card-text">Espaço para discussões “informáticas” e afins: artigos didáticos sobre linguagem C, representação de dados, estruturas de dados, pseudocódigos, probabilidade, simulações e matemática aplicada.</p>
+            </div>
+            <div class="card-footer">
+              <div class="project-links">
+                <a href="https://professored.wordpress.com/" target="_blank" rel="noopener noreferrer">Acessar blog</a>
+                <a href="https://professored.wordpress.com/category/aulas/" target="_blank" rel="noopener noreferrer">Categoria Aulas</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-meta">Ensaios &amp; Divulgação · Medium</span>
+              <h3 class="card-title">Prof. Ed — ED1rac no Medium</h3>
+              <p class="card-text">Ensaios autorais sobre teoria dos números e computação, cinema versus literatura, cultura e reflexões filosófico-sociais sobre governo e sociedade.</p>
+            </div>
+            <div class="card-footer">
+              <div class="project-links">
+                <a href="https://edkallenn.medium.com/" target="_blank" rel="noopener noreferrer">Perfil no Medium</a>
+                <a href="https://edkallenn.medium.com/lets-talk-about-sophie-germain-primes-71de2560f38d" target="_blank" rel="noopener noreferrer">Sophie Germain Primes</a>
+                <a href="https://edkallenn.medium.com/from-the-politeia-to-the-bourgeois-dictatorship-reflections-on-government-power-and-illusion-10b91b6db9fb" target="_blank" rel="noopener noreferrer">From the Politeia...</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-meta">Materiais Didáticos Abertos · SlideShare</span>
+              <h3 class="card-title">Cartilhas Técnicas &amp; Slides Abertos</h3>
+              <p class="card-text">Guias práticos e apresentações completas de apoio acadêmico em computação científica (GNU Octave, 87 slides), estatística/ciência de dados em R e fundamentos de cibersegurança.</p>
+            </div>
+            <div class="card-footer">
+              <div class="project-links">
+                <a href="https://pt.slideshare.net/slideshow/cartilha-de-octave-para-matematica-computacionalpdf/252134896" target="_blank" rel="noopener noreferrer">Cartilha de Octave</a>
+                <a href="https://pt.slideshare.net/slideshow/cartilha-de-r-para-estatstica-e-data-sciencepdf/252268928" target="_blank" rel="noopener noreferrer">Cartilha de R</a>
+                <a href="https://pt.slideshare.net/slideshow/ameacas-ataques-e-cyberseguranca-bsicapdf/256214972" target="_blank" rel="noopener noreferrer">Cibersegurança Básica</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-meta">Literatura, Acervo &amp; Cultura Digital</span>
+              <h3 class="card-title">Leitura, Cultura &amp; Música de Games</h3>
+              <p class="card-text">Catálogo de leituras e resenhas no Goodreads (433+ livros), resenhas literárias no Tumblr <em>Eu li nos livros</em>, notas do <em>Professor Ed</em> e análises de trilhas sonoras de jogos em <em>The Sound of Game Music</em>.</p>
+            </div>
+            <div class="card-footer">
+              <div class="project-links">
+                <a href="https://www.goodreads.com/user/show/63752865-edkallenn-lima" target="_blank" rel="noopener noreferrer">Goodreads</a>
+                <a href="https://eulinoslivros.tumblr.com/" target="_blank" rel="noopener noreferrer">Eu li nos livros</a>
+                <a href="https://professored.tumblr.com/" target="_blank" rel="noopener noreferrer">Professor Ed</a>
+                <a href="https://musicadegames.wordpress.com/" target="_blank" rel="noopener noreferrer">Sound of Game Music</a>
+              </div>
             </div>
           </article>
         </div>
@@ -446,7 +605,14 @@
           <p class="section-lead">Trabalhos de Conclusão de Curso (TCC) orientados na graduação em Ciência da Computação do Centro Universitário de João Pessoa (Unipê), organizados por ano de orientação. Em trabalhos científicos, o orientador integra a autoria como coautor ao lado dos orientandos (<a href="https://lattes.cnpq.br/3469088081618413" target="_blank" rel="noopener noreferrer">registros no Currículo Lattes</a> e bancas de 2026).</p>
         </div>
 
-        <div class="year-group">
+        <div class="filter-bar" role="group" aria-label="Filtrar orientações por ano">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (18)</button>
+          <button type="button" class="filter-btn" data-filter="2026" aria-pressed="false">2026 (10)</button>
+          <button type="button" class="filter-btn" data-filter="2025" aria-pressed="false">2025 (5)</button>
+          <button type="button" class="filter-btn" data-filter="2024" aria-pressed="false">2024 (3)</button>
+        </div>
+
+        <div class="year-group" data-year="2026">
           <div class="year-header">
             <h3 class="subsection-title">2026</h3>
             <span class="year-count">10 trabalhos · Ciência da Computação (Unipê)</span>
@@ -574,7 +740,14 @@
           </div>
         </div>
 
-        <div class="year-group">
+        <div class="filter-bar" role="group" aria-label="Filtrar orientações por ano">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (18)</button>
+          <button type="button" class="filter-btn" data-filter="2026" aria-pressed="false">2026 (10)</button>
+          <button type="button" class="filter-btn" data-filter="2025" aria-pressed="false">2025 (5)</button>
+          <button type="button" class="filter-btn" data-filter="2024" aria-pressed="false">2024 (3)</button>
+        </div>
+
+        <div class="year-group" data-year="2025">
           <div class="year-header">
             <h3 class="subsection-title">2025</h3>
             <span class="year-count">5 trabalhos concluídos · Ciência da Computação (Unipê)</span>
@@ -642,7 +815,7 @@
           </div>
         </div>
 
-        <div class="year-group">
+        <div class="year-group" data-year="2024">
           <div class="year-header">
             <h3 class="subsection-title">2024</h3>
             <span class="year-count">3 trabalhos concluídos · Ciência da Computação (Unipê)</span>
@@ -786,6 +959,20 @@
               <div class="project-links">
                 <a href="https://ed1rac.github.io/projeto-ML/" target="_blank" rel="noopener noreferrer">Página Pages</a>
                 <a href="https://github.com/ed1rac/projeto-ML" target="_blank" rel="noopener noreferrer">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-meta">Gestão Corporativa · FastAPI &amp; Docker</span>
+              <h3 class="card-title">SIS-MISSÕES PF</h3>
+              <p class="card-text">Plataforma web corporativa (FastAPI, Pydantic v2, SQLite e Docker) para planejamento, controle financeiro de diárias e passagens aéreas, prestação de contas e auditoria de missões e servidores da Polícia Federal.</p>
+            </div>
+            <div class="card-footer">
+              <span class="tag">Python · FastAPI · Docker</span>
+              <div class="project-links">
+                <a href="https://github.com/ed1rac/sistema-missoes" target="_blank" rel="noopener noreferrer">Repo</a>
               </div>
             </div>
           </article>
@@ -939,6 +1126,7 @@
                 <li><a href="https://ed1rac.github.io/estruturas-dados-com-python3/" target="_blank" rel="noopener noreferrer">Python 3: Algoritmos e Estruturas de Dados</a> (<a href="https://github.com/ed1rac/estruturas-dados-com-python3" target="_blank" rel="noopener noreferrer">repo</a>)</li>
                 <li><a href="https://ed1rac.github.io/POO-2017-2-C-/" target="_blank" rel="noopener noreferrer">Programação Orientada a Objetos em C# (2017.2)</a> (<a href="https://github.com/ed1rac/POO-2017-2-C-" target="_blank" rel="noopener noreferrer">repo</a>)</li>
                 <li><a href="https://ed1rac.github.io/POO/" target="_blank" rel="noopener noreferrer">POO — Apostila e Exemplos Java</a> (<a href="https://github.com/ed1rac/POO" target="_blank" rel="noopener noreferrer">repo</a>)</li>
+                <li><a href="https://ed1rac.github.io/learning_programming/" target="_blank" rel="noopener noreferrer">Learning Programming — Sandbox Multilíngue (C, C++, Java, Python, JS)</a> (<a href="https://github.com/ed1rac/learning_programming" target="_blank" rel="noopener noreferrer">repo</a>)</li>
                 <li><a href="https://ed1rac.github.io/ed1rac/" target="_blank" rel="noopener noreferrer">Portfólio GitHub Pages (@ed1rac)</a> (<a href="https://github.com/ed1rac/ed1rac" target="_blank" rel="noopener noreferrer">repo</a>)</li>
               </ul>
             </div>
@@ -1204,6 +1392,14 @@
             <h3 class="subsection-title">Apresentações de Trabalhos, Conferências &amp; Palestras</h3>
             <ul class="media-list">
               <li class="media-item">
+                <a href="https://pt.slideshare.net/slideshow/ameacas-ataques-e-cyberseguranca-bsicapdf/256214972" target="_blank" rel="noopener noreferrer">Ameaças, Ataques e Cibersegurança Básica</a>
+                <span class="media-source">SlideShare</span>
+              </li>
+              <li class="media-item">
+                <a href="https://www.tjac.jus.br/2020/11/mecanismos-de-protecao-e-privacidade-on-line-sao-apresentados-em-palestra-da-justica-acreana/" target="_blank" rel="noopener noreferrer">Mecanismos de proteção e privacidade on-line — Palestra institucional no Tribunal de Justiça do Acre (TJAC)</a>
+                <span class="media-source">TJAC · Nov/2020</span>
+              </li>
+              <li class="media-item">
                 <span><strong>As Fake News e os mecanismos de detecção automáticos</strong> — TechWeek IFAC</span>
                 <span class="media-source">2018</span>
               </li>
@@ -1226,6 +1422,10 @@
               <li class="media-item">
                 <span><strong>“Minha Trajetória Profissional”</strong> — Feira de Informação Profissional (Fundação Bradesco, Rio Branco/AC)</span>
                 <span class="media-source">16/09/2016</span>
+              </li>
+              <li class="media-item">
+                <a href="https://pt.slideshare.net/slideshow/a-matemtica-apenas-uma-linguagem-parte-1/76747831" target="_blank" rel="noopener noreferrer">A Matemática é apenas uma linguagem — Parte 1</a>
+                <span class="media-source">SlideShare</span>
               </li>
               <li class="media-item">
                 <a href="https://pt.slideshare.net/edkallenn/a-matemtica-de-tudo-edkallenn-lima" target="_blank" rel="noopener noreferrer">A matemática de tudo — Semana da Matemática (Escola Kairala José Kairala, Brasiléia/AC)</a>
@@ -1272,6 +1472,14 @@
               <li class="media-item">
                 <a href="https://www.youtube.com/watch?v=OTD34NqC7Ks" target="_blank" rel="noopener noreferrer">Reportagem do Acre TV (Rede Amazônica / Globo) sobre cuidados com redes sem fio públicas</a>
                 <span class="media-source">YouTube · 2015</span>
+              </li>
+              <li class="media-item">
+                <a href="https://agencia.ac.gov.br/secom-reune-assessores-institucionais-para-tratar-sobre-encontro-de-governadores/" target="_blank" rel="noopener noreferrer">Secom reúne assessores institucionais para tratar sobre encontro de governadores (representação da Comunicação Social da PF/AC)</a>
+                <span class="media-source">Agência de Notícias do Acre</span>
+              </li>
+              <li class="media-item">
+                <a href="https://g1.globo.com/ac/acre/noticia/2014/03/policia-federal-no-ac-paralisa-atividades-por-72-horas.html" target="_blank" rel="noopener noreferrer">Polícia Federal no AC paralisa atividades por 72 horas (comunicação sindical junto ao Sinpofac)</a>
+                <span class="media-source">G1 Acre · Mar/2014</span>
               </li>
               <li class="media-item">
                 <span>Veja dicas para aumentar espaço na memória do celular (Acre TV / G1)</span>
@@ -1446,7 +1654,31 @@
               StackShare
             </a>
           </li>
+          <li>
+            <a class="social-link" href="https://www.goodreads.com/user/show/63752865-edkallenn-lima" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h6M9 11h6"/></svg>
+              Goodreads (433+ livros)
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="https://buymeacoffee.com/edkallenn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+              Buy Me a Coffee
+            </a>
+          </li>
         </ul>
+
+        <article class="card support-card" aria-label="Apoie projetos open-source e materiais didáticos">
+          <div>
+            <span class="card-meta">Open Source &amp; Materiais Didáticos</span>
+            <h3 class="card-title">Apoie o Trabalho Aberto</h3>
+            <p class="card-text">Se minhas cartilhas, repositórios didáticos ou ferramentas de código aberto foram úteis nos seus estudos ou projetos, você pode apoiar a continuidade do trabalho pelo Buy Me a Coffee ou via PIX (chave e-mail: <code>edkevan@gmail.com</code> — titular: Edkallenn Silva de Lima).</p>
+          </div>
+          <div class="card-footer">
+            <span class="tag">PIX: edkevan@gmail.com</span>
+            <a href="https://buymeacoffee.com/edkallenn" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>

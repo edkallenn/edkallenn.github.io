@@ -3,7 +3,7 @@
 * Eu sou policial federal e professor, mestre em Ciência da Computação e apaixonado pelo conhecimento. Pai e marido devotado.
 
 <div align="center">
-  <img src="https://live.staticflickr.com/1905/44893317802_ed542612f9.jpg" alt="Foto de perfil de Edkallenn Silva de Lima" width="478" height="478">
+  <img src="assets/img/profile.jpg" alt="Foto de perfil de Edkallenn Silva de Lima" width="478" height="478">
 </div>
 
 ## Sumário
@@ -31,7 +31,7 @@
 * **Fui professor** das disciplinas de *Estrutura de Dados* (2018, 2019.1, 2020/1), *Matemática e Lógica Computacional / Lógica e Matemática para a Computação* (2018, 2019.1), *Programação Orientada a Objetos* (2018), *Fundamentos de Programação e Algoritmos*, *POO para a Web* (2021), *Gestão de TI* (2018), *Estatística Computacional*, *Análise e Projeto Orientado a Objetos / Projeto Orientado a Objetos*, *Fundamentos de Sistemas de Informação (Fundamentos de SI)*, *Empreendedorismo* (2018, inclusive no curso de Estética e Cosmética) e *Linguagem de Programação* (2018-2) nos cursos de **Sistemas de Informação, Redes de Computadores, Análise e Desenvolvimento de Sistemas e CST em Estética e Cosmética** do [Centro Educacional Uninorte](https://www.uninorteac.edu.br/) (2012–2021, além de ter ministrado em 2007 as disciplinas de *Algoritmos* e *Álgebra Relacional*).
 * **Fui professor** de *Perícia Forense Computacional I* e *Segurança em Sistemas Computacionais* no curso de **Pós-Graduação (Especialização) em Computação Forense** do [Centro Educacional Uninorte](https://www.uninorteac.edu.br/) (2020–2021).
 * **Professor de Legislação Especial** no cursinho preparatório para a Polícia Federal **PF Aprova Mais**.
-* Tenho experiência na área de *Ciência da Computação*, com ênfase em *Sistemas de Informação, Programação, Algoritmos, Estruturas de Dados, Matemática e Complexidade Computacional*.
+* Tenho experiência na área de *Ciência da Computação* desde **1989** (do **MS-DOS e Assembly Z80** a **LLMs e arquiteturas cloud-native** — mais de 35 anos de atuação), com ênfase em *Sistemas de Informação, Programação, Algoritmos, Estruturas de Dados, Matemática, Complexidade Computacional, Arquitetura Hexagonal, Clean Architecture, Offline-First (PWA), algoritmos em grafos, computação quântica e ensino de programação na era da IA*.
 * Tenho experiência com desenvolvimento, implantação e análise de soluções de TI em âmbito empresarial e governamental, tendo participado e liderado projetos de *desenvolvimento, implantação, gestão e evolução de sistemas* utilizando *tecnologias livres e proprietárias* para arquiteturas **Linux, Windows e Solaris** (Unix-like/POSIX).
 * Tenho sólida experiência em **didática**, atuando como professor há mais de duas décadas (e no ensino superior desde 2007).
 * Já fui professor de **Informática, Matemática, História, Redação, Organização de Empresas, Inglês, Programação, Algoritmos e Álgebra, Webdesign (HTML, Dreamweaver, Flash, Fireworks e Publicação na Web)**, além de **Introdução ao Processamento de Dados, Organização de Empresas, Inglês Técnico e Informática Básica e Avançada** no ***Curso Técnico em Manutenção e Hardware da Contil Informática***.
@@ -45,20 +45,23 @@
 
 ## Apresentações de Trabalhos, Conferências ou Palestras
 
+* **[Ameaças, Ataques e Cibersegurança Básica.](https://pt.slideshare.net/slideshow/ameacas-ataques-e-cyberseguranca-bsicapdf/256214972)** *Apresentação conceitual no SlideShare sobre vulnerabilidades, engenharia social, phishing, malware e estratégias de mitigação.*
+* **[Mecanismos de proteção e privacidade on-line.](https://www.tjac.jus.br/2020/11/mecanismos-de-protecao-e-privacidade-on-line-sao-apresentados-em-palestra-da-justica-acreana/)** *Palestra institucional no Tribunal de Justiça do Acre (TJAC) sobre proteção digital, privacidade e prevenção a estelionatos eletrônicos.* Novembro de 2020.
 * **As Fake News e os mecanismos de detecção automáticos.** *Palestra na TechWeek 2018 – Semana de Informática do Instituto Federal do Acre.* 2018.
 * **[Fake News e o mito da pós-verdade](https://pt.slideshare.net/edkallenn/fake-news-e-o-mito-da-psverdadepdf).** *Palestra na II Semana de Tecnologia da Informação, Comunicação e Inovação da Uninorte.* 25 de maio de 2018. Auditório da Uninorte, Acre.
 * **[Onde estão as mulheres na TI?](https://www.youtube.com/watch?v=bG6y_wodRNM)** *Palestra de abertura da I Semana de Tecnologia da Informação, Comunicação e Inovação da Uninorte/AC.* 2017 – Rio Branco, Acre.
 * **[Alfabetização Digital](https://pt.slideshare.net/edkallenn/alfabetizao-digital-252135641).** *Palestra de abertura da TechWeek 2017 – Semana de Informática do Instituto Federal do Acre.* 2017.
 * **[Segurança da informação: proteção ou transtorno?](https://pt.slideshare.net/edkallenn/palestra-segurana-da-informao-proteo-ou-transtorno)** *Palestra na EMBRAPA/ACRE – Semana da Segurança de Informação.* 2016 – Rio Branco, Acre.
 * **“Minha Trajetória Profissional”.** *Feira de Informação Profissional – Fundação Bradesco.* Rio Branco, Acre, em 16/09/2016.
+* **[A Matemática é apenas uma linguagem — Parte 1.](https://pt.slideshare.net/slideshow/a-matemtica-apenas-uma-linguagem-parte-1/76747831)** *Apresentação de divulgação científica no SlideShare sobre a evolução histórica e social da matemática.*
 * **[A matemática de tudo](https://pt.slideshare.net/edkallenn/a-matemtica-de-tudo-edkallenn-lima).** *Palestra de abertura da Semana da Matemática da Escola Estadual Kairala José Kairala (KJK).* Brasiléia, Acre, 2008.
 
 ## Produção Bibliográfica
 
 ### Livros publicados:
 * **Cartilha de Python, R e Prolog para Inteligência Artificial** (*Série Aprenda Sozinho, Vol. 3*). 1. ed. Independently published (Amazon Serviços de Varejo do Brasil LTDA), 1 out. 2024. 116 p. ISBN-13: 979-8340949936. ASIN: B0DJD9XJPT. [Link para o livro](https://www.amazon.com.br/CARTILHA-PYTHON-Intelig%C3%AAncia-Artificial-Portuguese/dp/B0DJD9XJPT/).
-* **Introdução a R para Estatística e Data Science.** 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2023. v. 1. 157 p. ASIN (Edição Digital): B0CLZ2NWHV. [Link para o livro](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Estat%C3%ADstica-Science-Aprenda-Sozinho-ebook/dp/B0CLZ2NWHV/).
-* **Expressões Regulares: Conceitos, Usos e Aplicações na Web.** 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2020. v. 1. 70 p. ISBN: 9798635708750. ASIN (Edição Digital): B086XMJ4B9. [Link para o livro](https://www.amazon.com.br/Express%C3%B5es-Regulares-Conceitos-Aplica%C3%B5es-Aprenda-ebook/dp/B086XMJ4B9).
+* **Introdução a R para Estatística e Data Science** (*Série Aprenda Sozinho*). 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2023. v. 1. 157 p. ASIN (Edição Digital): B0CLZ2NWHV. [Link para o livro](https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Estat%C3%ADstica-Science-Aprenda-Sozinho-ebook/dp/B0CLZ2NWHV/).
+* **Expressões Regulares: Conceitos, Usos e Aplicações na Web** (*Série Aprenda Sozinho*). 1. ed. São Paulo: Amazon Serviços de Varejo do Brasil LTDA, 2020. v. 1. 70 p. ISBN: 9798635708750. ASIN (Edição Digital): B086XMJ4B9. [Link para o livro](https://www.amazon.com.br/Express%C3%B5es-Regulares-Conceitos-Aplica%C3%B5es-Aprenda-ebook/dp/B086XMJ4B9).
 * **Análises e Inovações Sociais e Humanas.** 1. ed. Editora Norat, 2024. v. 1. 483 p. *Organizado por Alfredo Rangel Ribeiro e Markus Samuel Leite Norat.* ISBN-10: 658618374X. ISBN-13: 978-6586183740. [Link para o livro](https://editoranorat.com.br/analises-e-inovacoes-sociais-e-humanas/). Capítulo de abertura: *"A Semântica da Informação: Dado, Conhecimento e Competência em Foco"*.
 
 ### Textos em jornais de notícias/revistas:
@@ -69,6 +72,15 @@
 1. **LIMA, E. S.** *Aplicação de Mineração de Dados e Aprendizagem de Máquina na Detecção de Conflitos Diretos entre Políticas de Controle de Acesso.* Janeiro de 2021. (Dissertação de Mestrado). [Link para o texto completo](https://www.researchgate.net/publication/383823025_Aplicacao_de_Mineracao_de_dados_e_Aprendizagem_de_Maquina_na_deteccao_de_conflitos_diretos_entre_politicas_de_controle_de_acesso_Application_of_Data_Mining_and_Machine_Learning_in_the_detection_of_dir).
 2. **SILVA, M.; OLIVEIRA, A.; VIEIRA, V.; LIMA, E. S.** *Problemas Matemáticos de Xadrez: Caracterizando o Problema de Dominação.* 2017. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/301282933_Problemas_Matematicos_de_Xadrez_Caracterizando_o_Problema_de_Dominacao).
 3. **LIMA, E. S.** *Os Desenvolvedores Realmente Usam Testes no Desenvolvimento Ágil?* Maio de 2018. (Artigo publicado em coautoria). [Link para o artigo](https://www.researchgate.net/publication/383823073_Os_desenvolvedores_realmente_usam_testes_no_desenvolvimento_agil_Do_developers_really_use_testing_in_agile_distributed_development_A_survey).
+
+### Blogs, Ensaios & Cartilhas Abertas:
+* **Computador de Papel: O Conteúdo da Forma (WordPress)** — Discussões “informáticas”, linguagem C, representação de dados, estruturas de dados, pseudocódigos, probabilidade e matemática aplicada: [Blog](https://professored.wordpress.com/) · [Categoria Aulas](https://professored.wordpress.com/category/aulas/).
+* **Prof. Ed — ED1rac (Medium)** — Ensaios sobre teoria dos números, cinema vs. literatura e filosofia política: [Perfil](https://edkallenn.medium.com/) · [Let's talk about Sophie Germain primes](https://edkallenn.medium.com/lets-talk-about-sophie-germain-primes-71de2560f38d) · [From the Politeia to the Bourgeois Dictatorship](https://edkallenn.medium.com/from-the-politeia-to-the-bourgeois-dictatorship-reflections-on-government-power-and-illusion-10b91b6db9fb).
+* **Cartilhas Técnicas & Slides Abertos (SlideShare):**
+  * [Cartilha de Octave para Matemática Computacional (87 slides)](https://pt.slideshare.net/slideshow/cartilha-de-octave-para-matematica-computacionalpdf/252134896)
+  * [Cartilha de R para Estatística e Data Science](https://pt.slideshare.net/slideshow/cartilha-de-r-para-estatstica-e-data-sciencepdf/252268928)
+  * [Ameaças, Ataques e Cibersegurança Básica](https://pt.slideshare.net/slideshow/ameacas-ataques-e-cyberseguranca-bsicapdf/256214972)
+* **Leitura, Cultura & Música de Games:** [Goodreads (433+ livros)](https://www.goodreads.com/user/show/63752865-edkallenn-lima) · [Eu li nos livros (Tumblr)](https://eulinoslivros.tumblr.com/) · [Professor Ed (Tumblr)](https://professored.tumblr.com/) · [The Sound of Game Music](https://musicadegames.wordpress.com/).
 
 ## Orientações Acadêmicas
 
@@ -105,11 +117,15 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 * [Minhas apresentações no SlideShare](https://pt.slideshare.net/edkallenn/presentations)
 * [Meu perfil no X (antigo Twitter)](https://x.com/edkallenn)
 * [Meu GitHub pessoal (`ed1rac`)](https://github.com/ed1rac) · [Organização no GitHub (`edkallenn`)](https://github.com/edkallenn)
-* [Meu blog no WordPress](https://professored.wordpress.com/)
+* [Meu blog no WordPress (`Computador de papel`)](https://professored.wordpress.com/)
+* [Meu blog no Tumblr (`Professor Ed`)](https://professored.tumblr.com/)
 * [Meu blog: Eu li nos livros](https://eulinoslivros.tumblr.com/)
+* [Meu blog: The Sound of Game Music](https://musicadegames.wordpress.com/)
 * [Meu blog no Medium](https://edkallenn.medium.com/)
+* [Meu perfil no Goodreads (433+ livros)](https://www.goodreads.com/user/show/63752865-edkallenn-lima)
 * [Meu Facebook](https://www.facebook.com/edkallenn)
-* **Meu Podcast: Universo Literário** — Disponível no [Spotify](https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1). *(Apple Podcasts indisponível e Google Podcasts descontinuado).*
+* **Meu Podcast: Universo Literário** — Disponível no [Spotify](https://open.spotify.com/show/34CrwwDm5uW71mQmC2OiuO?si=7KuHr9RbRtuOqFlYcbu8tQ&dl_branch=1) · Colunas CBN: [Universo Literário (1-3)](https://cbnamazonia.com/rio-branco/universo-literario-1-3) · [Machado de Assis](https://cbnamazonia.com/rio-branco/universo-literario-1-10) · [Conheça o pai da fábula moderna](https://cbnamazonia.com/noticias/rio-branco/conheca-o-pai-da-fabula-moderna). *(Apple Podcasts indisponível e Google Podcasts descontinuado).*
+* [Apoiar meus projetos no Buy Me a Coffee](https://buymeacoffee.com/edkallenn)
 
 ## Grau de Instrução
 
@@ -141,6 +157,8 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 * Veja dicas para aumentar espaço na memória do celular — Acre TV / G1 (2017) — *[arquivo indisponível no Globoplay]*.
 * Quase metade dos brasileiros fazem compras pela internet usando o celular, diz pesquisa — Acre TV / G1 (2017) — *[arquivo indisponível no Globoplay]*.
 * [Programa "Soltando o Verbo" — entrevista sobre a tecnologia 5G](https://www.youtube.com/watch?v=O6Pq-TQcHCM)
+* [Secom reúne assessores institucionais para tratar sobre encontro de governadores — Agência de Notícias do Acre](https://agencia.ac.gov.br/secom-reune-assessores-institucionais-para-tratar-sobre-encontro-de-governadores/)
+* [Polícia Federal no AC paralisa atividades por 72 horas (comunicação sindical junto ao Sinpofac) — G1 Acre (mar/2014)](https://g1.globo.com/ac/acre/noticia/2014/03/policia-federal-no-ac-paralisa-atividades-por-72-horas.html)
 
 ## Experiência de voluntariado
 
@@ -166,8 +184,10 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 * **[GigaDownloader](https://ed1rac.github.io/GigaDownloader/)** ([Repositório](https://github.com/ed1rac/GigaDownloader)) — Aplicativo desktop leve e multiplataforma com interface gráfica (Python, yt-dlp, CustomTkinter) para download de vídeos e áudios.
 * **[Visualizador de Estruturas de Dados](https://ed1rac.github.io/Visualizador-de-Estruturas-de-Dados/)** ([Repositório](https://github.com/ed1rac/Visualizador-de-Estruturas-de-Dados)) — Visualizador estático e interativo de algoritmos e estruturas de dados (v2.2.0).
 * **[Projeto de Aprendizado de Máquina (IA)](https://ed1rac.github.io/projeto-ML/)** ([Repositório](https://github.com/ed1rac/projeto-ML)) — Experimentos práticos e notebooks aplicados a Machine Learning.
+* **[SIS-MISSÕES PF](https://github.com/ed1rac/sistema-missoes)** — Plataforma web corporativa (FastAPI, Pydantic v2, SQLite e Docker) para planejamento, controle financeiro de diárias e passagens aéreas, prestação de contas e auditoria de missões e servidores da Polícia Federal.
 * **[Minha dissertação de mestrado (UFAC)](https://ed1rac.github.io/Dissertacao-Ed/)** ([Repositório](https://github.com/ed1rac/Dissertacao-Ed))
 * **[Unipê — Laboratório de Estruturas de Dados](https://ed1rac.github.io/unipe-estruturas-dados/)** ([Repositório](https://github.com/ed1rac/unipe-estruturas-dados)) — Ambiente Codespaces pré-configurado com Docker, C, C++, Python e Java.
+* **[Learning Programming — Sandbox Multilíngue](https://ed1rac.github.io/learning_programming/)** ([Repositório](https://github.com/ed1rac/learning_programming)) — Ambiente laboratorial para comparação de paradigmas e sintaxes em C, C++, Java, Python, JS e HTML.
 * **[Aulas de Estruturas de Dados](https://ed1rac.github.io/AulasEstruturasDados/)** ([Repositório](https://github.com/ed1rac/AulasEstruturasDados))
 * **[Programação Web & Aplicações para Internet (Unipê)](https://ed1rac.github.io/programacaoweb/)** ([Repositório](https://github.com/ed1rac/programacaoweb))
 * **[Aulas de Linguagem de Programação (em Python, C e Java)](https://ed1rac.github.io/Aulas-de-Java-da-Uninorte/)** ([Repositório](https://github.com/ed1rac/Aulas-de-Java-da-Uninorte))
@@ -251,7 +271,7 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
   * **Chefe titular do NTI/PB** (2024 – junho de 2026), após atuar como chefe substituto (2023–2024).
   * Lotado na Unidade de Gestão Estratégica da SR/PF/PB (a partir de fevereiro de 2023).
   * Lotado no **GRCC** (Grupo de Repressão a Crimes Cibernéticos) da SR/PF/PB em João Pessoa (2022–março de 2023).
-  * **Chefe do Núcleo de Tecnologia da Informação** da Superintendência Regional da Polícia Federal no Acre (2011–2022) e **Chefe da Comunicação Social (CS)** da Polícia Federal no Acre (2010–2022), além de atuação em investigação/repressão a crimes cibernéticos e operações policiais diversas.
+  * **Chefe do Núcleo de Tecnologia da Informação** da Superintendência Regional da Polícia Federal no Acre (2011–2022) e **Chefe da Comunicação Social (CS)** da Polícia Federal no Acre (2010–2022), incluindo articulação institucional junto à Secom/AC, atuação histórica na imprensa/comunicação sindical junto ao Sinpofac, investigação/repressão a crimes cibernéticos e operações policiais diversas.
   * Lotado durante 3 anos em Epitaciolândia-AC, atuando com repressão a entorpecentes, imigração, segurança privada, serviços institucionais e análise criminal (2007–2010).
 * **Professor de Ensino Superior — Centro Universitário de João Pessoa (Unipê)** (2022–atual):
   * Disciplinas: *Programação Orientada a Objetos*, *Programação Web*, *Estruturas de Dados I e II*, *Linguagem de Programação*, *Programação de Computadores*, *Aplicações para a Internet*, *Técnicas de Desenvolvimento de Algoritmos*, *Perícia Forense Computacional* e *Modelagem Matemática para Computação* (Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas e Sistemas para Internet).
@@ -267,6 +287,7 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 * **Funcionário e Consultor de TI** da empresa CONTAB – Contabilidade Brasiléia (1992–1993; 1995–1998 como Auxiliar Administrativo e Gerente de TI; e consultoria eventual).
 * **Professor** de Informática (DOS, Windows, Office, Lógica de Programação, Pascal, C e Delphi) na Compuservice's Informática (1995–1996) e instrutor de cursos na SEJUSP-AC (2003–2007).
 * **Professor particular** de Matemática (fundamental, médio e superior), Língua Portuguesa, Redação e História (desde 1998).
+* **Início na Computação (1989)** — Trajetória iniciada em 1989, evoluindo do MS-DOS e Assembly Z80 até sistemas corporativos, engenharia de software e arquiteturas baseadas em LLMs e nuvem.
 
 ## Suporte ou Contato
 
@@ -294,6 +315,8 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 [![YouTube: Edkallenn](https://img.shields.io/badge/YouTube-%40edkallenn-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@edkallenn)
 [![SlideShare: Edkallenn](https://img.shields.io/badge/SlideShare-edkallenn-0077B5?style=flat-square)](https://pt.slideshare.net/edkallenn/presentations)
 [![Lattes](https://img.shields.io/badge/Lattes-Edkallenn-003366?style=flat-square)](https://lattes.cnpq.br/3469088081618413)
+[![Goodreads: Edkallenn](https://img.shields.io/badge/Goodreads-433%2B%20livros-372213?style=flat-square&logo=goodreads&logoColor=white)](https://www.goodreads.com/user/show/63752865-edkallenn-lima)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-edkallenn-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/edkallenn)
 
 <h3 align="center">Você pode me encontrar nos canais abaixo:</h3>
 
@@ -474,8 +497,13 @@ Trabalhos de Conclusão de Curso (TCC) orientados na graduação em **Ciência d
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ed1rac&langs_count=10&theme=tokyonight&layout=compact&hide=html" alt="Ed1rac :: Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ed1rac&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="Ed1rac :: GitHub Stats" />
 </p>
 <p align="center">Veja os repositórios e estatísticas completas diretamente no meu <a href="https://github.com/ed1rac?tab=repositories">GitHub pessoal (@ed1rac)</a>.</p>
+
+### Apoie o Trabalho Aberto
+
+Se minhas cartilhas, repositórios didáticos ou ferramentas de código aberto foram úteis nos seus estudos ou projetos, você pode apoiar pelo [Buy Me a Coffee](https://buymeacoffee.com/edkallenn) ou via **PIX** (chave e-mail: `edkevan@gmail.com` — titular: Edkallenn Silva de Lima).
 
 <h3 align="center"><code>"We're made of star stuff. We are a way for the cosmos to know itself"</code><br>- <i>Carl Sagan</i></h3>
 

@@ -811,6 +811,44 @@ ul, ol {
 }
 
 /* Academic Supervisions (Orientações) */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.filter-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.year-group.is-hidden {
+  display: none;
+}
+
 .year-group {
   margin-top: 2.5rem;
 }
@@ -960,6 +998,10 @@ ul, ol {
   width: 1.05rem;
   height: 1.05rem;
   flex-shrink: 0;
+}
+
+.support-card {
+  margin-top: 1.75rem;
 }
 
 /* Footer */
